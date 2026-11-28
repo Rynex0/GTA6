@@ -4,14 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090910">
-<meta name="description" content="GTA VI Leonida Archive: Jason ve Lucia hikâyesi, karakter bağlantıları, 61 hile kaydı, bölgeler, resmî görseller ve açık kaynak topluluk araçları.">
+<meta name="description" content="GTA VI Leonida Archive: güncel haber akışı, Leonida haritası, Jason ve Lucia, karakterler, 61 hile kaydı, resmî görseller ve rehberler.">
 <meta name="author" content="RynexDEV">
 <meta property="og:type" content="website">
 <meta property="og:title" content="GTA VI — Leonida Archive | RynexDEV">
-<meta property="og:description" content="Leonida için kapsamlı hayran arşivi: hikâye, karakterler, hileler, harita ve görseller.">
-<meta property="og:image" content="https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/global/downloads/wallpapers/games/vi/Jason_and_Lucia_01/Jason_and_Lucia_01_landscape.jpg">
+<meta property="og:description" content="GTA VI için güncel ve kaynaklı hayran arşivi: haberler, yama notları, müzik, harita, karakterler, hileler ve resmî görseller.">
+<meta property="og:image" content="https://www.rockstargames.com/VI/_next/static/media/hero.0q5-tr6h86ai7.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <title>GTA VI — Leonida Archive | RynexDEV</title>
+<meta name="date-modified" content="2026-11-28">
 <style>
 :root{
   --pink:#ff2d95;--cyan:#00e5ff;--gold:#ffc857;--bg:#090910;--bg2:#10111b;--panel:#151624;
@@ -55,7 +56,7 @@ button{cursor:pointer}
 .menu-toggle{display:none;background:transparent;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 10px}
 /* HERO */
 .hero{min-height:690px;min-height:min(850px,calc(100svh - 68px));position:relative;isolation:isolate;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.08)}
-.hero:before{content:"";position:absolute;inset:0;z-index:-2;background-image:url("https://www.rockstargames.com/VI/_next/static/media/Jason_Lucia_Rooftop_landscape.0c6p5do~-8~7..jpg?akim=1&imdensity=1&imwidth=3840");background-position:center 38%;background-size:cover;filter:saturate(1.06);transform:scale(1.02)}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background-image:url("https://www.rockstargames.com/VI/_next/static/media/hero.0q5-tr6h86ai7.jpg");background-position:center 38%;background-size:cover;filter:saturate(1.06);transform:scale(1.02)}
 .hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,7,13,.97) 0%,rgba(7,7,13,.86) 35%,rgba(7,7,13,.28) 72%,rgba(7,7,13,.48) 100%),linear-gradient(0deg,#090910 0%,transparent 34%,rgba(7,7,13,.24) 100%)}
 .hero-content{width:min(var(--max),calc(100% - 44px));margin:auto;padding:90px 0 125px}
 .hero-eyebrow{display:inline-flex;gap:10px;align-items:center;border:1px solid rgba(0,229,255,.35);background:rgba(0,229,255,.08);color:#a6f8ff;padding:8px 13px;border-radius:99px;text-transform:uppercase;letter-spacing:.16em;font-size:.68rem;font-weight:900}
@@ -188,6 +189,29 @@ button{cursor:pointer}
 .gallery-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s,filter .3s;filter:saturate(.95)}
 .gallery-item:hover img{transform:scale(1.06);filter:saturate(1.2)}
 .gallery-item:after{content:"VIEW";position:absolute;right:10px;bottom:10px;padding:5px 7px;border-radius:5px;background:rgba(0,0,0,.7);color:white;font-size:.58rem;font-weight:900;letter-spacing:.12em}
+/* COMMUNITY MAPS / CHEAT STATUS / RADIO NOTES */
+.community-maps{margin-top:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#151624,#0e0f18);padding:22px;overflow:hidden}
+.community-map-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:16px}
+.community-map-heading h3{font-size:1.55rem;letter-spacing:-.04em;margin:8px 0 4px}
+.community-map-heading p{color:var(--muted);font-size:.82rem;max-width:690px}
+.community-map-actions,.community-map-links{display:flex;gap:8px;flex-wrap:wrap}
+.map-switch{border:1px solid var(--line);background:#191a29;color:#c8c9d4;border-radius:9px;padding:9px 12px;font-size:.72rem;font-weight:900}
+.map-switch.active,.map-switch:hover{border-color:rgba(0,229,255,.5);background:rgba(0,229,255,.1);color:white}
+.community-map-frame-wrap{position:relative;min-height:560px;border:1px solid rgba(255,255,255,.1);border-radius:14px;overflow:hidden;background:#080a12}
+.community-map-frame-wrap iframe{display:block;width:100%;height:560px;border:0;background:#0b0c14}
+.community-map-fallback{position:absolute;left:12px;bottom:12px;padding:7px 10px;border-radius:7px;background:rgba(0,0,0,.78);color:#c8ccd8;font-size:.68rem;pointer-events:none}
+.community-map-links{margin-top:13px}
+.community-map-links .btn{font-size:.68rem;padding:10px 13px}
+.cheat-status-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 17px}
+.cheat-status-card{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#171927,#10111a)}
+.cheat-status-card strong{font-size:1.8rem;line-height:1;color:var(--cyan);letter-spacing:-.06em}
+.cheat-status-card span{font-size:.72rem;color:#b8bac8;font-weight:800;line-height:1.3;text-transform:uppercase;letter-spacing:.04em}
+.cheat-code-wrap{grid-column:3;min-width:0}
+.cheat-note{display:block;color:#d6bb83;font-size:.62rem;line-height:1.35;margin-top:5px;letter-spacing:0}
+.radio-note{margin:14px 0 18px;padding:14px 16px;border:1px solid rgba(0,229,255,.16);border-radius:11px;background:rgba(0,229,255,.035);color:#b8bac8;font-size:.76rem;line-height:1.6}
+.score-panel{border-color:rgba(0,229,255,.2);background:linear-gradient(100deg,rgba(0,229,255,.08),rgba(255,45,149,.05)),#11121c}
+@media(max-width:820px){.community-map-heading{display:block}.community-map-actions{margin-top:13px}.community-map-frame-wrap,.community-map-frame-wrap iframe{min-height:480px;height:480px}}
+@media(max-width:560px){.community-maps{padding:14px}.community-map-frame-wrap,.community-map-frame-wrap iframe{min-height:410px;height:410px}.community-map-links{display:grid}.cheat-status-grid{grid-template-columns:1fr;gap:8px}.cheat-status-card{padding:13px}.cheat-code-wrap{grid-column:1;grid-row:3}.radio-note{font-size:.72rem}}
 /* CREATOR / SOURCES */
 .creator-box{position:relative;border:1px solid rgba(0,229,255,.22);border-radius:22px;background:linear-gradient(120deg,rgba(255,45,149,.09),rgba(0,229,255,.06)),#11121c;padding:34px;display:grid;grid-template-columns:100px 1fr auto;align-items:center;gap:24px;overflow:hidden}
 .creator-avatar{width:88px;height:88px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(145deg,var(--pink),#933dff 55%,var(--cyan));color:white;font-weight:1000;font-size:2.1rem;box-shadow:0 10px 34px rgba(255,45,149,.22)}
@@ -222,7 +246,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
 @media(max-width:1050px){.nav-links{gap:0}.nav-links a{font-size:.65rem;padding:8px 6px}.characters-grid{grid-template-columns:repeat(3,1fr)}.regions-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:820px){.nav-inner{min-height:62px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;left:0;right:0;top:62px;padding:12px 17px 18px;background:rgba(9,9,16,.97);border-bottom:1px solid var(--line);flex-wrap:wrap;justify-content:flex-start}.nav-links.open{display:flex}.nav-links a{font-size:.7rem;padding:9px 11px}.hero{min-height:690px}.hero:after{background:linear-gradient(90deg,rgba(7,7,13,.94),rgba(7,7,13,.55)),linear-gradient(0deg,#090910 0%,transparent 55%)}.fact-inner{grid-template-columns:repeat(2,1fr)}.fact:nth-child(2){border-right:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}.stats-grid{grid-template-columns:repeat(2,1fr)}.map-layout{grid-template-columns:1fr}.map-poster{min-height:540px}.characters-grid{grid-template-columns:repeat(2,1fr)}.radio-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:repeat(3,1fr)}.creator-box{grid-template-columns:80px 1fr}.creator-links{grid-column:1/-1}}
-@media(max-width:560px){.wrap{width:calc(100% - 28px)}.section{padding:64px 0}.section-head{display:block}.section-head .small-link{display:inline-block;margin-top:15px}.hero-content{width:calc(100% - 32px);padding:82px 0 110px}.hero h1{font-size:clamp(4.8rem,24vw,7.2rem)}.hero-subtitle{letter-spacing:.16em;font-size:.83rem}.hero-copy{font-size:.9rem}.hero-meta{gap:17px;margin-top:35px}.hero-side-label{display:none}.fact{padding:16px 13px;gap:9px}.fact b{font-size:1.2rem}.fact span{font-size:.58rem}.stats-grid{gap:9px}.stat-card{padding:17px;min-height:120px}.stat-number{font-size:2.1rem}.regions-grid{grid-template-columns:1fr}.region-card{min-height:235px}.map-poster{min-height:400px}.map-info{padding:22px}.cheat-top{padding:17px}.cheat-search{width:100%}.cheat-list{padding:8px 12px 14px}.cheat-head{display:none}.cheat-row{grid-template-columns:1fr auto;gap:7px 12px;padding:13px 10px}.cheat-name{grid-column:1}.cheat-unlock{grid-column:1/-1;grid-row:2}.cheat-code{grid-column:1;grid-row:3}.copy-btn{grid-column:2;grid-row:1/4}.cheat-tabs{padding:12px}.characters-grid{grid-template-columns:1fr 1fr;gap:9px}.character-card img{height:150px}.character-info{padding:12px}.character-info h3{font-size:.96rem}.character-info p{font-size:.69rem}.mystery-layout,.edition-grid{grid-template-columns:1fr}.radio-grid{grid-template-columns:1fr}.album-panel{align-items:flex-start;flex-direction:column}.platform-row{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr);gap:8px}.creator-box{grid-template-columns:1fr;text-align:center;padding:24px}.creator-avatar{margin:auto}.creator-links{justify-content:center}.footer-inner{display:block}.footer-note{margin-top:8px}.lang-box{padding:28px 20px}.lang-logo{font-size:3rem}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}.section{padding:64px 0}.section-head{display:block}.section-head .small-link{display:inline-block;margin-top:15px}.hero-content{width:calc(100% - 32px);padding:82px 0 110px}.hero h1{font-size:clamp(4.8rem,24vw,7.2rem)}.hero-subtitle{letter-spacing:.16em;font-size:.83rem}.hero-copy{font-size:.9rem}.hero-meta{gap:17px;margin-top:35px}.hero-side-label{display:none}.fact{padding:16px 13px;gap:9px}.fact b{font-size:1.2rem}.fact span{font-size:.58rem}.stats-grid{gap:9px}.stat-card{padding:17px;min-height:120px}.stat-number{font-size:2.1rem}.regions-grid{grid-template-columns:1fr}.region-card{min-height:235px}.map-poster{min-height:400px}.map-info{padding:22px}.cheat-top{padding:17px}.cheat-search{width:100%}.cheat-list{padding:8px 12px 14px}.cheat-head{display:none}.cheat-row{grid-template-columns:1fr auto;gap:7px 12px;padding:13px 10px}.cheat-name{grid-column:1}.cheat-unlock{grid-column:1/-1;grid-row:2}.cheat-code-wrap{grid-column:1;grid-row:3}.copy-btn{grid-column:2;grid-row:1/4}.cheat-tabs{padding:12px}.characters-grid{grid-template-columns:1fr 1fr;gap:9px}.character-card img{height:150px}.character-info{padding:12px}.character-info h3{font-size:.96rem}.character-info p{font-size:.69rem}.mystery-layout,.edition-grid{grid-template-columns:1fr}.radio-grid{grid-template-columns:1fr}.album-panel{align-items:flex-start;flex-direction:column}.platform-row{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr);gap:8px}.creator-box{grid-template-columns:1fr;text-align:center;padding:24px}.creator-avatar{margin:auto}.creator-links{justify-content:center}.footer-inner{display:block}.footer-note{margin-top:8px}.lang-box{padding:28px 20px}.lang-logo{font-size:3rem}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
 
@@ -308,6 +332,35 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
 .video-disclaimer{margin-top:15px;color:#85899b;font-size:.72rem;line-height:1.6}
 @media(max-width:560px){.video-group{padding:14px;margin-top:19px}.youtube-grid{gap:9px}.youtube-card{border-radius:11px}.youtube-card-meta{align-items:flex-start;flex-direction:column;padding:10px;gap:8px}.youtube-card-meta strong{font-size:.72rem}.youtube-open{font-size:.59rem;padding:6px 8px}.youtube-play{width:46px;height:34px;border-radius:10px;font-size:1rem}.youtube-badge{left:7px;top:7px;font-size:.48rem;padding:4px 6px}.shorts-grid .youtube-card-visual,.shorts-grid .youtube-player{width:min(100%,220px)}.video-group-head h3{font-size:1rem}}
 
+
+/* CURRENT NEWS FEED */
+.news-intro{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:-8px 0 20px;padding:13px 15px;border:1px solid rgba(0,229,255,.19);border-radius:12px;background:linear-gradient(100deg,rgba(0,229,255,.06),rgba(255,45,149,.045))}
+.news-intro strong{font-size:.77rem;color:#dffcff;letter-spacing:.04em}
+.news-intro span{font-size:.69rem;color:var(--muted)}
+.news-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.news-filter{border:1px solid var(--line);background:#171825;color:#aeb0bf;padding:9px 13px;border-radius:9px;font-size:.7rem;font-weight:900;letter-spacing:.04em;transition:.2s}
+.news-filter:hover,.news-filter.active{color:#fff;border-color:rgba(0,229,255,.42);background:rgba(0,229,255,.09)}
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.news-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:17px;background:linear-gradient(150deg,#181a29,#10111a);transition:transform .23s,border-color .23s,box-shadow .23s}
+.news-card:hover{transform:translateY(-4px);border-color:rgba(0,229,255,.32);box-shadow:0 18px 40px rgba(0,0,0,.27)}
+.news-image{width:100%;display:block;position:relative;aspect-ratio:16/9;padding:0;border:0;background:#10121d;overflow:hidden;cursor:zoom-in}
+.news-image img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .45s}
+.news-card:hover .news-image img{transform:scale(1.045)}
+.news-image:after{content:"ROCKSTAR GAMES / OFFICIAL MEDIA";position:absolute;left:10px;bottom:10px;padding:5px 7px;border:1px solid rgba(255,255,255,.2);border-radius:5px;background:rgba(4,5,10,.72);color:#e6e9f2;font-size:.52rem;letter-spacing:.1em;font-weight:900}
+.news-content{padding:17px 17px 18px}
+.news-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;color:#8c90a1;font-size:.62rem;font-weight:850;letter-spacing:.09em;text-transform:uppercase}
+.news-tag{color:var(--cyan);border:1px solid rgba(0,229,255,.24);background:rgba(0,229,255,.055);padding:4px 7px;border-radius:5px;white-space:nowrap}
+.news-card h3{font-size:1.07rem;line-height:1.2;letter-spacing:-.025em;margin-bottom:9px}
+.news-card p{font-size:.78rem;line-height:1.6;color:var(--muted);min-height:76px}
+.news-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:15px;padding-top:12px;border-top:1px solid var(--line)}
+.news-source{font-size:.62rem;color:#85899b;font-weight:800}
+.news-read{color:#bffaff;text-decoration:none;font-size:.68rem;font-weight:950;white-space:nowrap}
+.news-read:hover{color:white}
+.news-empty{grid-column:1/-1;padding:34px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px}
+.news-footnote{margin-top:15px;color:#777b8c;font-size:.69rem;line-height:1.6}
+@media(max-width:900px){.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.news-grid{grid-template-columns:1fr}.news-content{padding:15px}.news-card p{min-height:0}.news-intro{align-items:flex-start;flex-direction:column}}
+
 </style>
 </head>
 <body>
@@ -328,7 +381,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
 
 <header class="hero" id="top">
   <div class="hero-content">
-    <div class="hero-eyebrow"><span class="live-dot"></span><span data-i18n="hero.status">YAYINDA · 19 Kasım 2026</span></div>
+    <div class="hero-eyebrow"><span class="live-dot"></span><span data-i18n="hero.status">GÜNCEL · 28 KASIM 2026</span></div>
     <h1>GTA <span>VI</span></h1>
     <div class="hero-subtitle" data-i18n="hero.subtitle">LEONIDA EYALETİ · VICE CITY</div>
     <p class="hero-copy" data-i18n="hero.copy">Güneşin en parlak olduğu yerde, hikâyeler en karanlık hâlini alır. Jason, Lucia ve Leonida'nın her köşesi için hazırlanmış bağımsız hayran arşivi.</p>
@@ -352,6 +405,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
     </a>
     <div class="nav-links" id="navLinks">
       <a href="#genel" data-i18n="nav.overview">Genel</a>
+      <a href="#haberler" data-i18n="nav.news">Haberler</a>
       <a href="#bolgeler" data-i18n="nav.regions">Bölgeler</a>
       <a href="#harita" data-i18n="nav.map">Harita</a>
       <a href="#hikaye" data-i18n="nav.story">Hikâye</a>
@@ -393,6 +447,29 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
   </div>
 </section>
 
+<section class="section wrap reveal" id="haberler">
+  <div class="section-head">
+    <div>
+      <div class="kicker" data-i18n="news.kicker">GÜNCEL DOSYA / HABER AKIŞI</div>
+      <h2 class="section-title" data-i18n-html="news.title">LEONIDA'DAN <span class="accent">SON HABERLER</span></h2>
+      <p class="section-sub" data-i18n="news.sub">Rockstar duyuruları, resmî yama notları, oyun müzikleri ve güvenilir yayınlardan seçilmiş güncel gelişmeler.</p>
+    </div>
+    <a class="small-link" href="https://www.rockstargames.com/newswire?tag=vi" target="_blank" rel="noopener noreferrer" data-i18n="news.all">Rockstar Newswire ↗</a>
+  </div>
+  <div class="news-intro"><strong data-i18n="news.lastChecked">SON KONTROL · 28 KASIM 2026</strong><span data-i18n="news.note">Kartlar kaynak yayın tarihine göre sıralanır. Her başlık doğrudan asıl kaynağa bağlanır.</span></div>
+  <div class="news-filters" role="toolbar" aria-label="News filters">
+    <button class="news-filter active" type="button" data-news-filter="all" data-i18n="news.filterAll">Tümü</button>
+    <button class="news-filter" type="button" data-news-filter="official" data-i18n="news.filterOfficial">Resmî</button>
+    <button class="news-filter" type="button" data-news-filter="update" data-i18n="news.filterUpdate">Yama</button>
+    <button class="news-filter" type="button" data-news-filter="music" data-i18n="news.filterMusic">Müzik</button>
+    <button class="news-filter" type="button" data-news-filter="review" data-i18n="news.filterReview">İnceleme</button>
+    <button class="news-filter" type="button" data-news-filter="media" data-i18n="news.filterMedia">Görsel</button>
+    <button class="news-filter" type="button" data-news-filter="guide" data-i18n="news.filterGuide">Rehber</button>
+  </div>
+  <div class="news-grid" id="newsGrid" aria-live="polite"></div>
+  <p class="news-footnote" data-i18n="news.disclaimer">Bu bölüm 28 Kasım 2026'da kontrol edilmiş editoryal haber seçkisidir; otomatik canlı haber servisi değildir. Resmî duyurular, bağımsız incelemeler ve rehberler kaynak türüne göre etiketlenir. Yeni duyurular için Rockstar Newswire bağlantısını kullan.</p>
+</section>
+
 <section class="section wrap reveal" id="bolgeler">
   <div class="section-head"><div><div class="kicker" data-i18n="regions.kicker">DOSYA 02 / SAHA REHBERİ</div><h2 class="section-title" data-i18n-html="regions.title">LEONIDA'NIN <span class="accent">ALTI YÜZÜ</span></h2><p class="section-sub" data-i18n="regions.sub">Rockstar'ın resmî tanıtımlarında yer alan altı ana bölge. Kartlara dokunarak kısa bölge notlarını aç.</p></div><a class="small-link" href="https://www.rockstargames.com/VI/only-in-leonida" target="_blank" rel="noopener" data-i18n="regions.source">Resmî People & Places ↗</a></div>
   <div class="regions-grid" id="regionsGrid"></div>
@@ -412,6 +489,26 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
       </div>
       <p class="map-disclaimer" data-i18n="map.note">Not: Rockstar haritası resmîdir. İnteraktif haritalardaki pinler ve koordinatlar topluluk verisidir; her konumun kesinliği aynı değildir.</p>
     </div>
+  </div>
+  <div class="community-maps">
+    <div class="community-map-heading">
+      <div><div class="kicker" data-i18n="map.communityKicker">TOPLULUK HARİTALARI</div>
+      <h3 data-i18n="map.communityTitle">Leonida'yı interaktif keşfet</h3>
+      <p data-i18n="map.communityCopy">Aşağıdaki haritalar Rockstar'ın resmî haritası değil; üçüncü taraf topluluk ve yayıncı araçlarıdır. İşaretler ve keşif verileri değişebilir.</p></div>
+      <div class="community-map-actions">
+        <button class="map-switch active" type="button" data-map-src="state">State of Leonida</button>
+        <button class="map-switch" type="button" data-map-src="ign">IGN Map</button>
+      </div>
+    </div>
+    <div class="community-map-frame-wrap">
+      <iframe id="communityMapFrame" src="https://map.stateofleonida.net/" title="State of Leonida interactive community map" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <div class="community-map-fallback" data-i18n="map.embedFallback">Harita burada açılmazsa doğrudan yeni sekmede görüntüle.</div>
+    </div>
+    <div class="community-map-links">
+      <a class="btn btn-cyan" href="https://map.stateofleonida.net/" target="_blank" rel="noopener noreferrer" data-i18n="map.openState">State of Leonida haritasını aç ↗</a>
+      <a class="btn btn-secondary" href="https://www.ign.com/maps/gta-6/leonida" target="_blank" rel="noopener noreferrer" data-i18n="map.openIgn">IGN Leonida haritasını aç ↗</a>
+    </div>
+    <p class="map-disclaimer" data-i18n="map.communityNote">Not: Bu sayfa üçüncü taraf haritaları gömülü göstermeyi dener. Harita sağlayıcısının güvenlik ayarları iframe kullanımını engellerse yukarıdaki dış bağlantılar çalışmaya devam eder.</p>
   </div>
 </section>
 
@@ -433,7 +530,12 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
 </section>
 
 <section class="section wrap reveal" id="hileler">
-  <div class="section-head"><div><div class="kicker" data-i18n="cheats.kicker">DOSYA 05 / KOD DEFTERİ</div><h2 class="section-title" data-i18n-html="cheats.title">HİLE <span class="accent">ARŞİVİ</span></h2><p class="section-sub" data-i18n="cheats.sub">Şu ana kadar yayımlanmış tuş dizileri ve açılma koşulları. Kod bilgisi henüz paylaşılmayanlar açıkça işaretlenmiştir.</p></div><a class="small-link" href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/" target="_blank" rel="noopener" data-i18n="cheats.source">Hile kaynak rehberi ↗</a></div>
+  <div class="section-head"><div><div class="kicker" data-i18n="cheats.kicker">DOSYA 05 / KOD DEFTERİ</div><h2 class="section-title" data-i18n-html="cheats.title">HİLE <span class="accent">ARŞİVİ</span></h2><p class="section-sub" data-i18n="cheats.sub">Şu ana kadar yayımlanmış tuş dizileri ve açılma koşulları. Kod bilgisi henüz paylaşılmayanlar açıkça işaretlenmiştir.</p></div><a class="small-link" href="https://gtaaddict.com/gta-6/cheats/" target="_blank" rel="noopener" data-i18n="cheats.source">Hile kaynak rehberi ↗</a></div>
+  <div class="cheat-status-grid" aria-label="Cheat archive status">
+    <article class="cheat-status-card"><strong>61</strong><span data-i18n="cheats.totalCount">Toplam hile kaydı</span></article>
+    <article class="cheat-status-card"><strong>21</strong><span data-i18n="cheats.publishedCount">Rehberlerde tuş dizisi yayımlanan</span></article>
+    <article class="cheat-status-card"><strong>40</strong><span data-i18n="cheats.pendingCount">Tuş dizisi henüz yayımlanmayan</span></article>
+  </div>
   <div class="cheat-shell">
     <div class="cheat-top">
       <div class="cheat-warning"><span class="warning-icon">!</span><span data-i18n="cheats.warning">Hileler ana hikâye bittikten sonra açılıyor; her biri için ek şart bulunuyor. Hile kullanıldığında kayıt, kupa ve başarımlar devre dışı kalabiliyor. Kodlar resmî Rockstar listesi değil, oyun rehberlerinden derlenmiştir.</span></div>
@@ -450,7 +552,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
     </div>
     <div class="cheat-tabs" id="cheatTabs" role="tablist" aria-label="Cheat categories"></div>
     <div class="cheat-list" id="cheatList" aria-live="polite"></div>
-    <p class="cheat-source" data-i18n-html="cheats.foot">Tuş dizileri PC Gamer'ın 19 Kasım 2026 güncellemeli rehberinden aktarılmıştır. Bilinmeyen kodlar tahmin edilmemiştir. <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/" target="_blank" rel="noopener">Kaynağı aç ↗</a></p>
+    <p class="cheat-source" data-i18n-html="cheats.foot">Tuş dizileri 27 Kasım 2026 tarihli GTA Addict listesi ve 23 Kasım güncellemeli PC Gamer / GamesRadar rehberleriyle karşılaştırıldı. Türkçe ek kaynak: Monster Notebook. Rockstar'ın resmî hile listesi bulunmadığından uyuşmazlıklar ayrıca işaretlenir. <a href="https://gtaaddict.com/gta-6/cheats/" target="_blank" rel="noopener">GTA Addict</a> · <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/" target="_blank" rel="noopener">PC Gamer</a> · <a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/" target="_blank" rel="noopener">GamesRadar</a> · <a href="https://blog.monsternotebook.com.tr/gta-6-hileleri/" target="_blank" rel="noopener">Monster Notebook</a></p>
   </div>
 </section>
 
@@ -458,7 +560,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
   <div class="section-head">
     <div>
       <div class="kicker" data-i18n="video.kicker">EK DOSYA / YOUTUBE ARŞİVİ</div>
-      <h2 class="section-title" data-i18n-html="video.title">GTA VI <span class="accent">HACK VİDEOLARI</span></h2>
+      <h2 class="section-title" data-i18n-html="video.title">GTA VI <span class="accent">VİDEO ARŞİVİ</span></h2>
       <p class="section-sub" data-i18n="video.sub">Paylaştığın YouTube videoları ve Shorts içerikleri. Kapak görseline basarak videoyu doğrudan bu sayfada oynatabilirsin.</p>
     </div>
     <a class="small-link" href="https://www.youtube.com/results?search_query=GTA+6+hack" target="_blank" rel="noopener noreferrer" data-i18n="video.more">YouTube’da daha fazlası ↗</a>
@@ -510,7 +612,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
 <section class="section wrap reveal" id="radyo">
   <div class="section-head"><div><div class="kicker" data-i18n="music.kicker">DOSYA 09 / SES FREKANSI</div><h2 class="section-title" data-i18n-html="music.title">LEONIDA'NIN <span class="accent">SESİ</span></h2><p class="section-sub" data-i18n="music.sub">Rockstar'ın resmî müzik sayfasındaki radyo istasyonları ve yayımlanan albüm bilgileri.</p></div><a class="small-link" href="https://www.rockstargames.com/VI/music" target="_blank" rel="noopener" data-i18n="music.source">Rockstar Music ↗</a></div>
   <div class="radio-grid" id="radioGrid"></div>
-  <div class="album-panel"><div><h3 data-i18n="music.albumTitle">Grand Theft Auto VI: The Album</h3><p data-i18n="music.albumCopy">Rockstar Newswire, 34 özgün parçalık albümün 20 Kasım 2026 itibarıyla tüm büyük dijital müzik servislerinde yayımlandığını duyurdu.</p></div><a class="btn btn-secondary" href="https://www.rockstargames.com/VI/music" target="_blank" rel="noopener" data-i18n="music.albumButton">Parçaları dinle ↗</a></div>
+  <p class="radio-note" data-i18n="music.radioNote">Rockstar'ın resmî olarak tanıttığı istasyonlar yukarıdaki altı kanaldır. Associated Press'in 23 Kasım tarihli incelemesi oyunda toplam 22 radyo istasyonu ve 700'den fazla lisanslı parça bulunduğunu bildiriyor; bu sayı bağımsız inceleme kaynağıdır. Oyunda podcastler ve yaya gezerken kulaklıkla dinleme de bulunur.</p>
+  <div class="album-panel"><div><h3 data-i18n="music.albumTitle">Grand Theft Auto VI: The Album</h3><p data-i18n="music.albumCopy">34 özgün parçalık ana albüm 20 Kasım’da yayımlandı. 23 Kasım’da çıkan Deluxe Edition, 23 ek parça daha ekliyor.</p></div><a class="btn btn-secondary" href="https://www.rockstargames.com/VI/music" target="_blank" rel="noopener" data-i18n="music.albumButton">Parçaları dinle ↗</a></div>
+  <div class="album-panel score-panel"><div><span class="edition-tag" data-i18n="music.scoreTag">ORİJİNAL OYUN MÜZİĞİ</span><h3 data-i18n="music.scoreTitle">Justice — GTA VI Original Score</h3><p data-i18n="music.scoreCopy">Rockstar'ın duyurusuna göre 30 parçalık özgün skor albümü 11 Aralık 2026'da yayımlanacak. Albüm, oyunun dinamik müzik kurgusunu tamamlayan Justice imzalı besteleri içeriyor.</p></div><a class="btn btn-secondary" href="https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice" target="_blank" rel="noopener noreferrer" data-i18n="music.scoreButton">Resmî duyuruyu aç ↗</a></div>
 </section>
 
 <section class="section wrap reveal" id="surumler">
@@ -532,7 +636,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
 </section>
 
 <section class="section wrap reveal" id="galeri">
-  <div class="section-head"><div><div class="kicker" data-i18n="gallery.kicker">DOSYA 12 / GÖRSEL ARŞİV</div><h2 class="section-title" data-i18n-html="gallery.title">LEONIDA'DAN <span class="accent">KARELER</span></h2><p class="section-sub" data-i18n="gallery.sub">Rockstar Games'in resmî GTA VI medya galerisinden görseller. Görsele basarak büyütebilirsin.</p></div><a class="small-link" href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener" data-i18n="gallery.source">Rockstar medya arşivi ↗</a></div>
+  <div class="section-head"><div><div class="kicker" data-i18n="gallery.kicker">DOSYA 12 / GÖRSEL ARŞİV</div><h2 class="section-title" data-i18n-html="gallery.title">LEONIDA'DAN <span class="accent">KARELER</span></h2><p class="section-sub" data-i18n="gallery.sub">Rockstar Games'in resmî GTA VI medya galerisinden görseller. Görsele basarak büyütebilirsin.</p></div><a class="small-link" href="https://www.rockstargames.com/VI/media/screenshots" target="_blank" rel="noopener" data-i18n="gallery.source">Rockstar medya arşivi ↗</a></div>
   <div class="gallery-grid" id="galleryGrid"></div>
 </section>
 
@@ -556,6 +660,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
   </div>
   <div class="sources" aria-label="Sources">
     <a href="https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available" target="_blank" rel="noopener noreferrer">LAUNCH / NEWSWIRE</a>
+    <a href="https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s" target="_blank" rel="noopener noreferrer">NOV 23 / PATCH NOTES</a>
+    <a href="https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition" target="_blank" rel="noopener noreferrer">NOV 23 / DELUXE ALBUM</a>
     <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">ROCKSTAR / GTA VI</a>
     <a href="https://www.rockstargames.com/VI/only-in-leonida" target="_blank" rel="noopener">PEOPLE & PLACES</a>
     <a href="https://www.rockstargames.com/VI/media/artwork-wallpapers" target="_blank" rel="noopener">OFFICIAL MAP & ART</a>
@@ -564,11 +670,15 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
     <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/" target="_blank" rel="noopener noreferrer">STORY / MISSIONS</a>
     <a href="https://github.com/gta6map/gta6map.github.io" target="_blank" rel="noopener noreferrer">OPEN MAP DATA</a>
     <a href="https://www.gtabase.com/gta-6/map/" target="_blank" rel="noopener">COMMUNITY MAP</a>
+    <a href="https://map.stateofleonida.net/" target="_blank" rel="noopener noreferrer">STATE OF LEONIDA MAP</a>
+    <a href="https://www.ign.com/maps/gta-6/leonida" target="_blank" rel="noopener noreferrer">IGN INTERACTIVE MAP</a>
+    <a href="https://blog.monsternotebook.com.tr/gta-6-hileleri/" target="_blank" rel="noopener noreferrer">MONSTER / CHEAT GUIDE</a>
+    <a href="https://gtaaddict.com/gta-6/cheats/" target="_blank" rel="noopener noreferrer">CHEATS / NOV 27 CHECK</a>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap footer-inner"><div><div class="footer-brand">GTA VI · LEONIDA ARCHIVE</div><div style="margin-top:5px" data-i18n="footer.signature">Tasarım ve geliştirme: RynexDEV</div></div><p class="footer-note" data-i18n="footer.disclaimer">Bu bağımsız hayran çalışması Rockstar Games veya Take-Two Interactive ile bağlantılı değildir. GTA VI, görseller ve ilgili markalar hak sahiplerine aittir. Bilgiler 20 Kasım 2026 tarihinde kontrol edilmiştir.</p></div></footer>
+<footer><div class="wrap footer-inner"><div><div class="footer-brand">GTA VI · LEONIDA ARCHIVE</div><div style="margin-top:5px" data-i18n="footer.signature">Tasarım ve geliştirme: RynexDEV</div></div><p class="footer-note" data-i18n="footer.disclaimer">Bu bağımsız hayran çalışması Rockstar Games veya Take-Two Interactive ile bağlantılı değildir. GTA VI, görseller ve ilgili markalar hak sahiplerine aittir. Bilgiler 28 Kasım 2026 tarihinde yeniden kontrol edilmiştir.</p></div></footer>
 
 <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -581,7 +691,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 38px;background:#08090f;c
 
 const ASSET = 'https://www.rockstargames.com/VI/_next/static/media/';
 const IMG = {
-  hero: ASSET + 'Jason_Lucia_Rooftop_landscape.0c6p5do~-8~7..jpg?akim=1&imdensity=1&imwidth=3840',
+  hero: 'https://www.rockstargames.com/VI/_next/static/media/hero.0q5-tr6h86ai7.jpg',
   map: ASSET + 'Leonida_Map_Poster.08ir77j-.26ny.jpg?akim=1&imdensity=1&imwidth=3840',
   cover: ASSET + 'Official_Cover_Art_landscape.12.uu2irr.2_a.jpg?akim=1&imdensity=1&imwidth=3840',
   rooftop: ASSET + 'Jason_Lucia_Rooftop_landscape.0c6p5do~-8~7..jpg?akim=1&imdensity=1&imwidth=3840',
@@ -603,50 +713,52 @@ const IMG = {
 const I18N = {
 tr: {
  'lang.title':'Dilini seç','lang.sub':'Leonida arşivine devam etmek için dil seç.','lang.note':'Dili daha sonra üst menüden değiştirebilirsin.',
- 'hero.status':'YAYINDA · 19 Kasım 2026','hero.subtitle':'LEONIDA EYALETİ · VICE CITY','hero.copy':"Güneşin en parlak olduğu yerde, hikâyeler en karanlık hâlini alır. Jason, Lucia ve Leonida'nın her köşesi için hazırlanmış bağımsız hayran arşivi.",'hero.map':'Haritayı keşfet ↗','hero.cheats':'Hile arşivine git','hero.releaseLabel':'Çıkış tarihi','hero.platformLabel':'Platformlar','hero.editionsLabel':'Sürümler',
- 'nav.overview':'Genel','nav.regions':'Bölgeler','nav.map':'Harita','nav.cheats':'Hileler','nav.videos':'Videolar','nav.characters':'Karakterler','nav.secrets':'Bilinmeyenler','nav.music':'Radyo','nav.editions':'Sürümler','nav.faq':'SSS','nav.gallery':'Galeri',
+ 'hero.status':'GÜNCEL · 28 KASIM 2026','hero.subtitle':'LEONIDA EYALETİ · VICE CITY','hero.copy':"Güneşin en parlak olduğu yerde, hikâyeler en karanlık hâlini alır. Jason, Lucia ve Leonida'nın her köşesi için hazırlanmış bağımsız hayran arşivi.",'hero.map':'Haritayı keşfet ↗','hero.cheats':'Hile arşivine git','hero.releaseLabel':'Çıkış tarihi','hero.platformLabel':'Platformlar','hero.editionsLabel':'Sürümler',
+ 'news.kicker':'GÜNCEL DOSYA / HABER AKIŞI','news.title':"LEONIDA'DAN <span class=\"accent\">SON HABERLER</span>",'news.sub':'Rockstar duyuruları, resmî yama notları, oyun müzikleri ve güvenilir yayınlardan seçilmiş güncel gelişmeler.','news.all':'Rockstar Newswire ↗','news.lastChecked':'SON KONTROL · 28 KASIM 2026','news.note':'Kartlar kaynak yayın tarihine göre sıralanır. Her başlık doğrudan asıl kaynağa bağlanır.','news.filterAll':'Tümü','news.filterOfficial':'Resmî','news.filterUpdate':'Yama','news.filterMusic':'Müzik','news.filterReview':'İnceleme','news.filterMedia':'Görsel','news.filterGuide':'Rehber','news.disclaimer':'Bu bölüm 28 Kasım 2026 tarihinde kontrol edilmiş editoryal haber seçkisidir; otomatik canlı haber servisi değildir. Resmî duyurular, bağımsız incelemeler ve rehberler kaynak türüne göre etiketlenir. Yeni duyurular için Rockstar Newswire bağlantısını kullan.',
+ 'nav.overview':'Genel','nav.news':'Haberler','nav.regions':'Bölgeler','nav.map':'Harita','nav.cheats':'Hileler','nav.videos':'Videolar','nav.characters':'Karakterler','nav.secrets':'Bilinmeyenler','nav.music':'Radyo','nav.editions':'Sürümler','nav.faq':'SSS','nav.gallery':'Galeri',
  'fact.regions':'Resmî olarak tanıtılan bölge','fact.leads':'Ana oynanabilir karakter','fact.editions':'Resmî oyun sürümü','fact.images':'Rockstar lansman galerisi görseli',
- 'stats.kicker':'DOSYA 01 / GENEL BAKIŞ','stats.title':'RAKAMLARLA <span class="accent">LEONIDA</span>','stats.sub':'Sadece doğrulanmış veya resmî kaynaklarda görünen bilgiler. Tahminler kesin bilgi gibi sunulmaz.','stats.official':'Rockstar resmî sitesi ↗','stats.s1':'Tanıtılmış bölge','stats.s2':'Ana karakter','stats.s3':'Oyun sürümü','stats.s4':'Lansman ekran görüntüsü',
+ 'stats.kicker':'DOSYA 01 / GENEL BAKIŞ','stats.title':'RAKAMLARLA <span class="accent">LEONIDA</span>','stats.sub':'Sadece doğrulanmış veya resmî kaynaklarda görünen bilgiler. Tahminler kesin bilgi gibi sunulmaz.','stats.official':'Rockstar resmî sitesi ↗','stats.s1':'Tanıtılmış bölge','stats.s2':'Ana karakter','stats.s3':'Oyun sürümü','stats.s4':'Ana hikâye görevi (rehber sayımı)',
  'regions.kicker':'DOSYA 02 / SAHA REHBERİ', 'regions.title':"LEONIDA'NIN <span class='accent'>ALTI YÜZÜ</span>",'regions.sub':"Rockstar'ın resmî tanıtımlarında yer alan altı ana bölge. Kartlara dokunarak kısa bölge notlarını aç.",'regions.source':'Resmî People & Places ↗',
- 'map.kicker':'DOSYA 03 / KARTOGRAFYA','map.title':'BÜYÜK LEONIDA <span class="accent">HARİTASI</span>','map.sub':'Rockstar tarafından yayımlanan Leonida harita posteri. Tam çözünürlüklü indirme için resmî medya sayfasını kullan.','map.official':'Resmî harita indirme ↗','map.panelKicker':'LEONIDA · RESMÎ HARİTA','map.panelTitle':'Haritayı büyüt.<br>Detayları yakala.','map.panelCopy':'Harita görseline tıklayarak büyütebilir, Rockstar\'ın yüksek çözünürlüklü dosyasına veya topluluk tarafından hazırlanan interaktif haritalara geçebilirsin.','map.link1':'Rockstar · Resmî Leonida haritası','map.link2':'GTABase · İnteraktif keşif haritası','map.link3':'GTAMap · Topluluk haritası','map.note':'Not: Rockstar haritası resmîdir. İnteraktif haritalardaki pinler ve koordinatlar topluluk verisidir; her konumun kesinliği aynı değildir.',
- 'cheats.kicker':'DOSYA 05 / KOD DEFTERİ','cheats.title':'HİLE <span class="accent">ARŞİVİ</span>','cheats.sub':'61 hile kaydı: yayımlanan yön kombinasyonları, açılma şartları ve henüz bilinmeyen kodlar. Resmî Rockstar teyidi ile üçüncü taraf rehber bilgisini birbirinden ayırıyoruz.','cheats.source':'Hile kaynak rehberi ↗','cheats.warning':'Hileler ana hikâye bittikten sonra açılıyor; her biri için ek şart bulunuyor. Hile kullanıldığında kayıt, kupa ve başarımlar devre dışı kalabiliyor. Kodlar resmî Rockstar listesi değil, oyun rehberlerinden derlenmiştir.','cheats.search':'Hile ara...','cheats.foot':'Kod ve açılma şartları PC Gamer, PowerPyx ve Red Bull rehberleriyle karşılaştırılmıştır. Bazı kaynaklarda şartlar farklıdır; Rockstar resmî kod listesi yayımlamadı. <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/" target="_blank" rel="noopener noreferrer">PC Gamer</a> · <a href="https://www.powerpyx.com/gta-6-all-cheats/" target="_blank" rel="noopener noreferrer">PowerPyx</a> · <a href="https://www.redbull.com/us-en/gta-6-cheat-codes" target="_blank" rel="noopener noreferrer">Red Bull</a>',
+ 'map.kicker':'DOSYA 03 / KARTOGRAFYA','map.title':'BÜYÜK LEONIDA <span class="accent">HARİTASI</span>','map.sub':'Rockstar tarafından yayımlanan Leonida harita posteri. Tam çözünürlüklü indirme için resmî medya sayfasını kullan.','map.official':'Resmî harita indirme ↗','map.panelKicker':'LEONIDA · RESMÎ HARİTA','map.panelTitle':'Haritayı büyüt.<br>Detayları yakala.','map.panelCopy':'Harita görseline tıklayarak büyütebilir, Rockstar\'ın yüksek çözünürlüklü dosyasına veya topluluk tarafından hazırlanan interaktif haritalara geçebilirsin.','map.link1':'Rockstar · Resmî Leonida haritası','map.link2':'GTABase · İnteraktif keşif haritası','map.link3':'GTAMap · Topluluk haritası','map.note':'Not: Rockstar haritası resmîdir. İnteraktif haritalardaki pinler ve koordinatlar topluluk verisidir; her konumun kesinliği aynı değildir.','map.communityKicker':'TOPLULUK HARİTALARI','map.communityTitle':"Leonida'yı interaktif keşfet",'map.communityCopy':"Aşağıdaki haritalar Rockstar'ın resmî haritası değil; üçüncü taraf topluluk ve yayıncı araçlarıdır. İşaretler ve keşif verileri değişebilir.",'map.openState':'State of Leonida haritasını aç ↗','map.openIgn':'IGN Leonida haritasını aç ↗','map.embedFallback':'Harita burada açılmazsa doğrudan yeni sekmede görüntüle.','map.communityNote':'Not: Bu sayfa üçüncü taraf haritaları gömülü göstermeyi dener. Harita sağlayıcısının güvenlik ayarları iframe kullanımını engellerse yukarıdaki dış bağlantılar çalışmaya devam eder.',
+ 'cheats.kicker':'DOSYA 05 / KOD DEFTERİ','cheats.title':'HİLE <span class="accent">ARŞİVİ</span>','cheats.sub':'61 hile kaydı içeriyor. 27 Kasım 2026 itibarıyla rehberlerde 21 tuş dizisi yayımlanmış, 40 dizinin tuşları henüz paylaşılmamış görünüyor. Kaynaklar arasında uyuşmayan kombinasyonları ayrıca belirtiyoruz; Rockstar resmî bir hile listesi yayımlamadı.','cheats.source':'En yeni hile karşılaştırması ↗','cheats.totalCount':'Toplam hile kaydı','cheats.publishedCount':'Tuş dizisi yayımlanmış','cheats.pendingCount':'Tuş dizisi henüz yayımlanmamış','cheats.warning':'Hileler ana hikâye bittikten sonra açılıyor; her biri için ek şart bulunuyor. Hile kullanıldığında kayıt, kupa ve başarımlar devre dışı kalabiliyor. Kodlar resmî Rockstar listesi değil, oyun rehberlerinden derlenmiştir.','cheats.search':'Hile ara...','cheats.foot':'Kodlar 27 Kasım GTA Addict, 23 Kasım PC Gamer ve GamesRadar rehberleriyle karşılaştırıldı; Türkçe karşılaştırma için Monster Notebook da eklendi. Bazı kombinasyonlar veya açılma koşulları kaynaklar arasında farklıdır. <a href="https://gtaaddict.com/gta-6/cheats/" target="_blank" rel="noopener noreferrer">GTA Addict</a> · <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/" target="_blank" rel="noopener noreferrer">PC Gamer</a> · <a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/" target="_blank" rel="noopener noreferrer">GamesRadar</a> · <a href="https://blog.monsternotebook.com.tr/gta-6-hileleri/" target="_blank" rel="noopener noreferrer">Monster Notebook</a>',
  'characters.kicker':'DOSYA 06 / DOSYALAR','characters.title':"LEONIDA'NIN <span class='accent'>İNSANLARI</span>",'characters.sub':"Rockstar'ın resmî karakter tanıtımlarında yer alan isimler. Kartlarda kısa, spoilersız biyografi notları var.",'characters.source':'Resmî karakter dosyaları ↗',
  'mystery.kicker':'DOSYA 08 / ARAŞTIRMA MASASI','mystery.title':'BİLİNMEYENLER <span class="accent">DOSYASI</span>','mystery.sub':'Söylentiyle doğrulanmış bilgiyi ayır. Aşağıdaki başlıklar oyuna dair kamuya açık kaynaklarda hâlâ netleşmemiş noktaları gösterir.',
- 'music.kicker':'DOSYA 09 / SES FREKANSI','music.title':"LEONIDA'NIN <span class='accent'>SESİ</span>",'music.sub':"Rockstar'ın resmî müzik sayfasındaki radyo istasyonları ve yayımlanan albüm bilgileri.",'music.source':'Rockstar Music ↗','music.albumTitle':'Grand Theft Auto VI: The Album','music.albumCopy':'Rockstar Newswire, 34 özgün parçalık albümün 20 Kasım 2026 itibarıyla tüm büyük dijital müzik servislerinde yayımlandığını duyurdu.','music.albumButton':'Parçaları dinle ↗',
+ 'music.kicker':'DOSYA 09 / SES FREKANSI','music.title':"LEONIDA'NIN <span class='accent'>SESİ</span>",'music.sub':"Rockstar'ın resmî müzik sayfasındaki radyo istasyonları ve yayımlanan albüm bilgileri.",'music.source':'Rockstar Music ↗','music.albumTitle':'Grand Theft Auto VI: The Album','music.albumCopy':'34 özgün parçalık ana albüm 20 Kasım’da yayımlandı. 23 Kasım’da çıkan Deluxe Edition, 23 ek parça daha ekliyor.','music.albumButton':'Parçaları dinle ↗','music.radioNote':"Rockstar'ın resmî olarak tanıttığı istasyonlar yukarıdaki altı kanaldır. Associated Press'in 23 Kasım tarihli incelemesi oyunda toplam 22 radyo istasyonu ve 700'den fazla lisanslı parça bulunduğunu bildiriyor; bu sayı bağımsız inceleme kaynağıdır. Oyunda podcastler ve yaya gezerken kulaklıkla dinleme de bulunur.",'music.scoreTag':'ORİJİNAL OYUN MÜZİĞİ','music.scoreTitle':'Justice — GTA VI Original Score','music.scoreCopy':"Rockstar'ın duyurusuna göre 30 parçalık özgün skor albümü 11 Aralık 2026'da yayımlanacak. Albüm, oyunun dinamik müzik kurgusunu tamamlayan Justice imzalı besteleri içeriyor.",'music.scoreButton':'Resmî duyuruyu aç ↗',
  'editions.kicker':'DOSYA 10 / DAĞITIM','editions.title':'OYUN <span class="accent">SÜRÜMLERİ</span>','editions.sub':'Rockstar Support tarafından listelenen iki sürüm. Fiyatlar ülke ve mağazaya göre değiştiğinden burada sabit fiyat yazılmamıştır.','editions.source':'Resmî sürüm karşılaştırması ↗','editions.standardTag':'TEMEL PAKET','editions.standard':'Standard Edition','editions.standardCopy':'Ana oyun. Fiziksel paket, disk yerine dijital indirme kodu içerir.','editions.standard1':'Grand Theft Auto VI tam oyun','editions.standard2':'Dijital veya fiziksel kutu seçeneği','editions.standard3':'Ultimate Edition yükseltmesi sonradan ayrıca alınabilir','editions.ultimateTag':'EK İÇERİKLİ PAKET','editions.ultimate':'Ultimate Edition','editions.ultimateCopy':"Ana oyun ve Jason & Lucia'nın hikâyesine dağıtılmış ek dijital içerikler.",'editions.ultimate1':'GTAVI: Ultimate Edition Upgrade','editions.ultimate2':"'95 Grotti Cheetah ve Hawk & Little Morgan revolver'ları",'editions.ultimate3':'Özel silah varyantları ve Vice City Style','editions.ultimate4':"Jason'ın safehouse araçları, Ganado Retro Build ve Rideout Customs Mod Shop",'editions.ultimate5':"Sara's Unisex Salon, Shitzu Squalo ve diğer özel oyun içi içerikler",'editions.ultimate6':'İçerikler bölümler boyunca açığa çıkar','editions.ps':'Resmî platform','editions.xbox':'Resmî platform','editions.pc':"Rockstar'ın resmî platform listesinde yer almıyor",
  'faq.kicker':'DOSYA 11 / SIK SORULANLAR','faq.title':'KISA <span class="accent">CEVAPLAR</span>','faq.sub':'Güncel, kaynaklı ve spoiler içermeyen temel bilgiler.',
- 'video.kicker':'EK DOSYA / YOUTUBE ARŞİVİ','video.title':'GTA VI <span class="accent">HACK VİDEOLARI</span>','video.sub':'Paylaştığın YouTube videoları ve Shorts içerikleri. Kapak görseline basarak videoyu doğrudan bu sayfada oynatabilirsin.','video.more':'YouTube’da daha fazlası ↗','video.standardTitle':'NORMAL VİDEOLAR','video.shortsTitle':'YOUTUBE SHORTS','video.items':'VİDEO','video.play':'VİDEOYU OYNAT','video.open':'YouTube’da aç ↗','video.note':'Videolar YouTube’daki üçüncü taraf kanallara aittir. Oynatma için internet bağlantısı gerekir; kapak görselleri YouTube üzerinden yüklenir.','gallery.kicker':'DOSYA 12 / GÖRSEL ARŞİV','gallery.title':"LEONIDA'DAN <span class='accent'>KARELER</span>",'gallery.sub':"Rockstar Games'in resmî GTA VI ekran görüntüleri ve tanıtım görselleri. Görsele basarak büyütebilirsin; görsellerin telif hakkı Rockstar/Take-Two'ya aittir.",'gallery.source':'Rockstar medya arşivi ↗',
+ 'video.kicker':'EK DOSYA / YOUTUBE ARŞİVİ','video.title':'GTA VI <span class="accent">VİDEO ARŞİVİ</span>','video.sub':'Paylaştığın YouTube videoları ve Shorts içerikleri. Kapak görseline basarak videoyu doğrudan bu sayfada oynatabilirsin.','video.more':'YouTube’da daha fazlası ↗','video.standardTitle':'NORMAL VİDEOLAR','video.shortsTitle':'YOUTUBE SHORTS','video.items':'VİDEO','video.play':'VİDEOYU OYNAT','video.open':'YouTube’da aç ↗','video.note':'Videolar YouTube’daki üçüncü taraf kanallara aittir. Oynatma için internet bağlantısı gerekir; kapak görselleri YouTube üzerinden yüklenir.','gallery.kicker':'DOSYA 12 / GÖRSEL ARŞİV','gallery.title':"LEONIDA'DAN <span class='accent'>KARELER</span>",'gallery.sub':"Rockstar Games'in resmî GTA VI ekran görüntüleri ve tanıtım görselleri. Görsele basarak büyütebilirsin; görsellerin telif hakkı Rockstar/Take-Two'ya aittir.",'gallery.source':'Rockstar medya arşivi ↗',
  'creator.kicker':'ARŞİVİ HAZIRLAYAN','creator.copy':'GTA VI hayranları için hazırlanmış bağımsız bir rehber ve keşif arşivi. Resmî Rockstar ürünü değildir; kaynaklar mümkün olduğunca doğrudan belirtilmiştir.',
- 'hero.status':'YAYINDA · 19 Kasım 2026','nav.story':'Hikâye','nav.connections':'Bağlar','nav.opensource':'Açık kaynak','fact.chapters':'Ana hikâye bölümü','stats.s4':'Ana hikâye görevi (rehber sayımı)',
+ 'hero.status':'GÜNCEL · 28 KASIM 2026','nav.story':'Hikâye','nav.connections':'Bağlar','nav.opensource':'Açık kaynak','fact.chapters':'Ana hikâye bölümü','stats.s4':'Ana hikâye görevi (rehber sayımı)',
  'story.kicker':'DOSYA 04 / ANA HİKÂYE','story.title':'İKİ HAYAT, <span class="accent">TEK KAÇIŞ</span>','story.sub':'Ana hikâyenin spoiler-light özeti ve beş bölümün rehberlerde listelenen görev dağılımı.','story.source':'Bölüm ve görev rehberi ↗','story.synopsisLabel':'ROCKSTAR RESMÎ HİKÂYE ÖZETİ','story.synopsisTitle':'Kolay bir vurgun ters gider. Leonida\'nın tamamı işin içine çekilir.','story.synopsis':'Jason ve Lucia, hayatın kendilerine karşı kurulduğunu çok iyi biliyor. Basit görünen bir iş kontrolden çıkınca ikili, Leonida eyaletine yayılan karanlık bir suç komplosunun ortasında kalıyor. Hayatta kalmak için birbirlerine her zamankinden fazla güvenmeleri gerekecek.','story.total':'✦ 5 BÖLÜM · 91 ANA HİKÂYE GÖREVİ (PC Gamer sayımı)','story.ch1no':'BÖLÜM 01 · 22 GÖREV','story.ch1':'Leonida Keys\'teki Jason\'ın çevresi ve Lucia\'nın özgürlüğe dönüşü. İki ana karakterin yolları kesişmeye başlar.','story.ch2no':'BÖLÜM 02 · 11 GÖREV','story.ch2':'Hikâye Port Gellhorn\'a açılır; Lucia\'nın yeni çevresi ve ikilinin ortak planı şekillenir.','story.ch3no':'BÖLÜM 03 · 26 GÖREV','story.ch3':'Vice City sahnesi büyür. Boobie Ike, Dre\'Quan, Real Dimez ve Raul gibi isimlerle bağlantılar kurulur.','story.ch4no':'BÖLÜM 04 · 25 GÖREV','story.ch4':'Şehirdeki iş ve suç çevreleri genişler; daha kapsamlı bir operasyon için hazırlıklar öne çıkar.','story.ch5no':'BÖLÜM 05 · 7 GÖREV','story.ch5':'Son bölüm. Final görev adını ve olaylarını burada açık etmiyoruz; böylece hikâye sürprizleri korunur.','story.note':'Not: 91 görev ve bölüm sayıları PC Gamer\'ın 18 Kasım 2026 tarihli görev rehberinden alınmıştır; Rockstar\'ın resmî oyun özeti değildir. Bazı rehberler isteğe bağlı işleri farklı sayabilir.',
  'cheats.howTitle':'KODLAR NASIL GİRİLİR?','cheats.reported':'ÜÇÜNCÜ TARAF REHBERLERİNDE YAYIMLANDI','cheats.psSteps':'Telefonu D-pad ↑ ile aç → L1 basılı tutup R1\'e bas → yön kodunu D-pad ile gir.','cheats.xboxSteps':'Telefonu D-pad ↑ ile aç → LB basılı tutup RB\'ye bas → yön kodunu D-pad ile gir.','cheats.caution':'Önemli: Hileler ana hikâye bittikten ve ilgili açılma şartı tamamlandıktan sonra kullanılabiliyor. Hile açınca kayıt, kupa ve başarımlar devre dışı kalıyor. Rockstar\'ın resmî hile listesi yok; kodlar rehberlerde yayımlanan bilgilerdir.',
  'links.kicker':'DOSYA 07 / BAĞLANTI ŞEMASI','links.title':'KİM, <span class="accent">KİME BAĞLI?</span>','links.sub':'Karakterlerin Rockstar biyografilerinde açıkça kurulan bağları. Teori ve çıkarımları gerçek bilgi gibi göstermiyoruz.','links.source':'Rockstar karakter arşivi ↗','links.jasonluciaTitle':'Ana ikili','links.jasonlucia':'Hikâyenin iki ana karakteri. Ters giden bir vurgun onları Leonida çapındaki suç komplosuna sürüklüyor; hayatta kalmaları birbirlerine güvenmelerine bağlı.','links.keysTitle':'Keys çevresi','links.keys':'Cal, Jason\'ın arkadaşı ve Brian\'ın iş ortağıdır. Brian, Jason\'a mülkünde kira almadan kalma imkânı verir; karşılığında yerel tahsilat işlerinde yardım bekler.','links.musicTitle':'Only Raw Records hattı','links.music':'Boobie ve Dre\'Quan müzik şirketinin ortaklarıdır. Dre\'Quan, Bae-Luxe ve Roxy\'den oluşan Real Dimez\'i plak şirketine almıştır; ikilinin daha önce DWNPLY ile hit parçası olmuştur.','links.raulTitle':'Riskli soygun ekibi','links.raul':'Raul tecrübeli bir banka soyguncusu; büyük riskleri göze alabilecek yetenekli kişileri arar. Rockstar, onun pervasızlığının her soygunda tehlikeyi artırdığını söylüyor.','links.loriTitle':'Brian\'ın ailesi','links.lori':'Lori, Brian\'ın üçüncü eşidir. İkisi Keys bölgesindeki tekne işletmesi üzerinden kaçakçılık faaliyetlerini sürdürür.','links.dwnplyTitle':'Eski müzik bağlantısı','links.dwnply':'Bae-Luxe ve Roxy lise yıllarından beri arkadaş. Yerel rapçi DWNPLY ile çıkardıkları erken dönem hit, onları daha geniş bir kitleye taşıdı.','links.note':'Bu şema Rockstar\'ın resmî karakter tanıtımlarındaki bağları özetler. Görevlerde ortaya çıkan tüm ittifakları, ihanetleri veya final sonuçlarını kapsadığı iddia edilmez.',
  'opensource.kicker':'DOSYA 13 / TOPLULUK VE KOD','opensource.title':'AÇIK KAYNAK <span class="accent">LABORATUVARI</span>','opensource.sub':'Harita verisi, topluluk atlasları ve incelenebilir örnek kod depoları. Bunlar Rockstar\'ın oyun kaynak kodu değildir.','opensource.map':'Leonida\'da şu ana kadar belirlenen işaret noktaları için topluluk haritası. Depo, landmark verisi ve harita döşemelerini yeniden kullanım için açıkça Public Domain olarak sunuyor.','opensource.atlas':'Yerel çalışabilen, arama ve kişisel işaretler içeren topluluk atlası. Kod lisansı AGPL-3.0-only; harita verisi için CC BY 4.0 atfı ayrıca korunmalı.','opensource.sandbox':'Three.js ve Rapier kullanan, GTA VI\'dan esinlenilmiş bağımsız tarayıcı sandbox projesi. Rockstar oyununun kodu veya resmî bir modu değildir.','opensource.rights':'Telif notu: Rockstar ekran görüntüleri ve tanıtım görselleri açık kaynak değildir. Bu arşivde görseller kaynağına hotlink ile gösterilir; lisansları veya mülkiyetleri RynexDEV\'e geçmez. Açık kaynak depolarını yeniden kullanırken her deponun lisansına ve atıf koşullarına uy.',
- 'footer.signature':'Tasarım ve geliştirme: RynexDEV','footer.disclaimer':'Bu bağımsız hayran çalışması Rockstar Games veya Take-Two Interactive ile bağlantılı değildir. GTA VI, görseller ve ilgili markalar hak sahiplerine aittir. Bilgiler 20 Kasım 2026 tarihinde kontrol edilmiştir.',
+ 'footer.signature':'Tasarım ve geliştirme: RynexDEV','footer.disclaimer':'Bu bağımsız hayran çalışması Rockstar Games veya Take-Two Interactive ile bağlantılı değildir. GTA VI, görseller ve ilgili markalar hak sahiplerine aittir. Bilgiler 28 Kasım 2026 tarihinde yeniden kontrol edilmiştir.',
  'tab.player':'Oyuncu','tab.combat':'Çatışma','tab.vehicle':'Araç','tab.environment':'Çevre','tab.filter':'Ekran filtresi','copy':'KOPYALA','copied':'Kod kopyalandı','notShared':'Tuş dizisi henüz yayımlanmadı','unlockUnknown':'Açılma koşulu henüz bilinmiyor','noResults':'Bu aramayla eşleşen hile bulunamadı.','count':'kayıt',
  'confirmed':'RESMÎ KAYNAK','unknown':'HENÜZ YAYIMLANMADI','community':'TOPLULUK VERİSİ','mapVisit':'Haritada incele ↗'
 },
 en: {
  'lang.title':'Choose your language','lang.sub':'Select a language to enter the Leonida archive.','lang.note':'You can change the language from the top menu later.',
- 'hero.status':'OUT NOW · NOVEMBER 19, 2026','hero.subtitle':'STATE OF LEONIDA · VICE CITY','hero.copy':'Where the sun shines brightest, stories turn darkest. An independent fan archive for Jason, Lucia and every corner of Leonida.','hero.map':'Explore the map ↗','hero.cheats':'Open cheat archive','hero.releaseLabel':'Release date','hero.platformLabel':'Platforms','hero.editionsLabel':'Editions',
- 'nav.overview':'Overview','nav.regions':'Regions','nav.map':'Map','nav.cheats':'Cheats','nav.videos':'Videos','nav.characters':'Characters','nav.secrets':'Unknowns','nav.music':'Radio','nav.editions':'Editions','nav.faq':'FAQ','nav.gallery':'Gallery',
+ 'hero.status':'UPDATED · NOVEMBER 28, 2026','hero.subtitle':'STATE OF LEONIDA · VICE CITY','hero.copy':'Where the sun shines brightest, stories turn darkest. An independent fan archive for Jason, Lucia and every corner of Leonida.','hero.map':'Explore the map ↗','hero.cheats':'Open cheat archive','hero.releaseLabel':'Release date','hero.platformLabel':'Platforms','hero.editionsLabel':'Editions',
+ 'news.kicker':'CURRENT FILE / NEWS FEED','news.title':'LATEST FROM <span class="accent">LEONIDA</span>','news.sub':'Selected updates from Rockstar announcements, official patch notes, game music and trusted publications.','news.all':'Rockstar Newswire ↗','news.lastChecked':'LAST CHECKED · NOVEMBER 28, 2026','news.note':'Cards are ordered by original publication date. Each headline links directly to its source.','news.filterAll':'All','news.filterOfficial':'Official','news.filterUpdate':'Updates','news.filterMusic':'Music','news.filterReview':'Reviews','news.filterMedia':'Media','news.filterGuide':'Guides','news.disclaimer':'This is an editorial news selection checked on November 28, 2026, not an automated live feed. Official announcements, independent reviews and guides are labeled by source type. Use Rockstar Newswire for new announcements.',
+ 'nav.overview':'Overview','nav.news':'News','nav.regions':'Regions','nav.map':'Map','nav.cheats':'Cheats','nav.videos':'Videos','nav.characters':'Characters','nav.secrets':'Unknowns','nav.music':'Radio','nav.editions':'Editions','nav.faq':'FAQ','nav.gallery':'Gallery',
  'fact.regions':'Officially revealed regions','fact.leads':'Playable protagonists','fact.editions':'Official game editions','fact.images':'Rockstar launch-gallery images',
- 'stats.kicker':'FILE 01 / OVERVIEW','stats.title':'LEONIDA <span class="accent">BY THE NUMBERS</span>','stats.sub':'Only confirmed details or information published by official sources. Estimates are not presented as facts.','stats.official':'Official Rockstar site ↗','stats.s1':'Revealed regions','stats.s2':'Main characters','stats.s3':'Game editions','stats.s4':'Launch screenshots',
+ 'stats.kicker':'FILE 01 / OVERVIEW','stats.title':'LEONIDA <span class="accent">BY THE NUMBERS</span>','stats.sub':'Only confirmed details or information published by official sources. Estimates are not presented as facts.','stats.official':'Official Rockstar site ↗','stats.s1':'Revealed regions','stats.s2':'Main characters','stats.s3':'Game editions','stats.s4':'Main story missions (guide count)',
  'regions.kicker':'FILE 02 / FIELD GUIDE','regions.title':'SIX FACES OF <span class="accent">LEONIDA</span>','regions.sub':'The six main regions featured in Rockstar’s official promotion. Select a card to open a short field note.','regions.source':'Official People & Places ↗',
- 'map.kicker':'FILE 03 / CARTOGRAPHY','map.title':'THE GREAT <span class="accent">LEONIDA MAP</span>','map.sub':'The Leonida map poster published by Rockstar. Use the official media page for the full-resolution download.','map.official':'Download official map ↗','map.panelKicker':'LEONIDA · OFFICIAL MAP','map.panelTitle':'Zoom in.<br>Find the details.','map.panelCopy':'Select the map image to enlarge it, or open Rockstar’s high-resolution file and community-built interactive maps.','map.link1':'Rockstar · Official Leonida map','map.link2':'GTABase · Interactive discovery map','map.link3':'GTAMap · Community map','map.note':'Note: The Rockstar poster is official. Pins and coordinates on interactive maps are community data and may vary in accuracy.',
- 'cheats.kicker':'FILE 05 / CODEBOOK','cheats.title':'CHEAT <span class="accent">ARCHIVE</span>','cheats.sub':'61 cheat entries: published D-pad combinations, unlock requirements and codes that remain unknown. Third-party guide reports are not presented as Rockstar confirmations.','cheats.source':'Cheat reference guide ↗','cheats.warning':'Cheats unlock after the main story and have individual requirements. Saving, trophies and achievements are disabled while cheats are active. Codes below come from third-party guides, not an official Rockstar list.','cheats.search':'Search cheats...','cheats.foot':'Codes and unlock requirements were compared across PC Gamer, PowerPyx and Red Bull. Some guides disagree; Rockstar has not published an official cheat list. <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/" target="_blank" rel="noopener noreferrer">PC Gamer</a> · <a href="https://www.powerpyx.com/gta-6-all-cheats/" target="_blank" rel="noopener noreferrer">PowerPyx</a> · <a href="https://www.redbull.com/us-en/gta-6-cheat-codes" target="_blank" rel="noopener noreferrer">Red Bull</a>',
+ 'map.kicker':'FILE 03 / CARTOGRAPHY','map.title':'THE GREAT <span class="accent">LEONIDA MAP</span>','map.sub':'The Leonida map poster published by Rockstar. Use the official media page for the full-resolution download.','map.official':'Download official map ↗','map.panelKicker':'LEONIDA · OFFICIAL MAP','map.panelTitle':'Zoom in.<br>Find the details.','map.panelCopy':'Select the map image to enlarge it, or open Rockstar’s high-resolution file and community-built interactive maps.','map.link1':'Rockstar · Official Leonida map','map.link2':'GTABase · Interactive discovery map','map.link3':'GTAMap · Community map','map.note':'Note: The Rockstar poster is official. Pins and coordinates on interactive maps are community data and may vary in accuracy.','map.communityKicker':'COMMUNITY MAPS','map.communityTitle':'Explore Leonida interactively','map.communityCopy':'The maps below are not Rockstar maps; they are third-party community and publisher tools. Pins and discoveries may change.','map.openState':'Open State of Leonida map ↗','map.openIgn':'Open IGN Leonida map ↗','map.embedFallback':'If the map does not load here, open it directly in a new tab.','map.communityNote':'This page attempts to embed third-party maps. If a provider blocks iframe access in its security settings, the external links above will still work.',
+ 'cheats.kicker':'FILE 05 / CODEBOOK','cheats.title':'CHEAT <span class="accent">ARCHIVE</span>','cheats.sub':'The archive contains 61 cheats. As of November 27, 2026, guides list 21 directional sequences; inputs for 40 remain unpublished. Conflicting combinations are flagged. Rockstar has not published an official cheat list.','cheats.source':'Latest cheat comparison ↗','cheats.totalCount':'Total cheat entries','cheats.publishedCount':'Input sequences published','cheats.pendingCount':'Input sequences not yet published','cheats.warning':'Cheats unlock after the main story and have individual requirements. Saving, trophies and achievements are disabled while cheats are active. Codes below come from third-party guides, not an official Rockstar list.','cheats.search':'Search cheats...','cheats.foot':'Codes were compared with GTA Addict (November 27), PC Gamer and GamesRadar (November 23), plus the Turkish Monster Notebook guide. Some input strings or unlock requirements differ between sources. <a href="https://gtaaddict.com/gta-6/cheats/" target="_blank" rel="noopener noreferrer">GTA Addict</a> · <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/" target="_blank" rel="noopener noreferrer">PC Gamer</a> · <a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/" target="_blank" rel="noopener noreferrer">GamesRadar</a> · <a href="https://blog.monsternotebook.com.tr/gta-6-hileleri/" target="_blank" rel="noopener noreferrer">Monster Notebook</a>',
  'characters.kicker':'FILE 06 / PEOPLE','characters.title':'THE PEOPLE OF <span class="accent">LEONIDA</span>','characters.sub':'Characters featured in Rockstar’s official bios. Short, spoiler-light notes are shown on each card.','characters.source':'Official character files ↗',
  'mystery.kicker':'FILE 08 / RESEARCH DESK','mystery.title':'THE UNKNOWN <span class="accent">DOSSIER</span>','mystery.sub':'Separate confirmed information from rumors. These are details that remain unclear in publicly available sources.',
- 'music.kicker':'FILE 09 / SOUND FREQUENCY','music.title':'THE SOUND OF <span class="accent">LEONIDA</span>','music.sub':'Radio stations and released album information from Rockstar’s official music page.','music.source':'Rockstar Music ↗','music.albumTitle':'Grand Theft Auto VI: The Album','music.albumCopy':'Rockstar Newswire announced the 34-track album for major streaming services; it is now available as of November 20, 2026.','music.albumButton':'Listen to tracks ↗',
+ 'music.kicker':'FILE 09 / SOUND FREQUENCY','music.title':'THE SOUND OF <span class="accent">LEONIDA</span>','music.sub':'Radio stations and released album information from Rockstar’s official music page.','music.source':'Rockstar Music ↗','music.albumTitle':'Grand Theft Auto VI: The Album','music.albumCopy':'The 34-track main album arrived November 20, 2026. The Deluxe Edition, released November 23, adds 23 more tracks.','music.albumButton':'Listen to tracks ↗','music.radioNote':'Rockstar has officially introduced the six stations above. The Associated Press review dated November 23 reports 22 radio stations and more than 700 licensed tracks in the game; that total is an independent review report, not a Rockstar station-by-station announcement. Podcasts and on-foot headphone listening are also supported.','music.scoreTag':'ORIGINAL GAME SCORE','music.scoreTitle':'Justice — GTA VI Original Score','music.scoreCopy':'Rockstar says the 30-track original score album is scheduled for December 11, 2026. The Justice compositions complement the game’s adaptive music design.','music.scoreButton':'Open official announcement ↗',
  'editions.kicker':'FILE 10 / DISTRIBUTION','editions.title':'GAME <span class="accent">EDITIONS</span>','editions.sub':'The two editions listed by Rockstar Support. Prices vary by region and store, so no fixed price is shown here.','editions.source':'Official editions comparison ↗','editions.standardTag':'BASE GAME','editions.standard':'Standard Edition','editions.standardCopy':'The base game. The physical package contains a download code instead of a disc.','editions.standard1':'Full Grand Theft Auto VI game','editions.standard2':'Digital or physical-box option','editions.standard3':'Ultimate Edition upgrade can be purchased separately later','editions.ultimateTag':'ADDITIONAL CONTENT','editions.ultimate':'Ultimate Edition','editions.ultimateCopy':'The base game plus digital extras woven through Jason and Lucia’s story.','editions.ultimate1':'GTAVI: Ultimate Edition Upgrade','editions.ultimate2':'’95 Grotti Cheetah and Hawk & Little Morgan revolvers','editions.ultimate3':'Personalized weapon variants and Vice City Style','editions.ultimate4':'Jason’s safehouse vehicles, Ganado Retro Build and Rideout Customs Mod Shop','editions.ultimate5':'Sara’s Unisex Salon, Shitzu Squalo and other exclusive in-game content','editions.ultimate6':'Content is uncovered across story chapters','editions.ps':'Official platform','editions.xbox':'Official platform','editions.pc':'Not listed on Rockstar’s official platform page',
  'faq.kicker':'FILE 11 / QUESTIONS','faq.title':'QUICK <span class="accent">ANSWERS</span>','faq.sub':'Current, sourced and spoiler-light essentials.',
- 'video.kicker':'EXTRA FILE / YOUTUBE ARCHIVE','video.title':'GTA VI <span class="accent">HACK VIDEOS</span>','video.sub':'The YouTube videos and Shorts you shared. Select a thumbnail to play the video directly on this page.','video.more':'More on YouTube ↗','video.standardTitle':'STANDARD VIDEOS','video.shortsTitle':'YOUTUBE SHORTS','video.items':'VIDEOS','video.play':'PLAY VIDEO','video.open':'Open on YouTube ↗','video.note':'Videos belong to their respective third-party YouTube channels. An internet connection is required for playback; thumbnails load from YouTube.','gallery.kicker':'FILE 12 / VISUAL ARCHIVE','gallery.title':'FRAMES FROM <span class="accent">LEONIDA</span>','gallery.sub':'Official Rockstar Games GTA VI screenshots and promotional artwork. Select an image to enlarge it; copyright remains with Rockstar/Take-Two.','gallery.source':'Rockstar media archive ↗',
+ 'video.kicker':'EXTRA FILE / YOUTUBE ARCHIVE','video.title':'GTA VI <span class="accent">VIDEO ARCHIVE</span>','video.sub':'The YouTube videos and Shorts you shared. Select a thumbnail to play the video directly on this page.','video.more':'More on YouTube ↗','video.standardTitle':'STANDARD VIDEOS','video.shortsTitle':'YOUTUBE SHORTS','video.items':'VIDEOS','video.play':'PLAY VIDEO','video.open':'Open on YouTube ↗','video.note':'Videos belong to their respective third-party YouTube channels. An internet connection is required for playback; thumbnails load from YouTube.','gallery.kicker':'FILE 12 / VISUAL ARCHIVE','gallery.title':'FRAMES FROM <span class="accent">LEONIDA</span>','gallery.sub':'Official Rockstar Games GTA VI screenshots and promotional artwork. Select an image to enlarge it; copyright remains with Rockstar/Take-Two.','gallery.source':'Rockstar media archive ↗',
  'creator.kicker':'ARCHIVE BY','creator.copy':'An independent guide and discovery archive for GTA VI fans. Not an official Rockstar product; sources are linked directly wherever possible.',
  'nav.story':'Story','nav.connections':'Links','nav.opensource':'Open source','fact.chapters':'Main story chapters','stats.s4':'Main story missions (guide count)',
  'story.kicker':'FILE 04 / MAIN STORY','story.title':'TWO LIVES, <span class="accent">ONE WAY OUT</span>','story.sub':'A spoiler-light story overview and the mission counts reported for all five chapters.','story.source':'Chapter and mission guide ↗','story.synopsisLabel':'OFFICIAL ROCKSTAR STORY SYNOPSIS','story.synopsisTitle':'An easy score goes wrong. All of Leonida gets pulled in.','story.synopsis':'Jason and Lucia have always known the deck is stacked against them. When an easy score goes wrong, the pair find themselves in the middle of a criminal conspiracy stretching across Leonida. To make it out alive, they will have to rely on each other more than ever.','story.total':'✦ 5 CHAPTERS · 91 MAIN STORY MISSIONS (PC Gamer count)','story.ch1no':'CHAPTER 01 · 22 MISSIONS','story.ch1':'Jason\'s world in the Leonida Keys and Lucia\'s return to freedom. The two protagonists\' paths begin to converge.','story.ch2no':'CHAPTER 02 · 11 MISSIONS','story.ch2':'The story moves to Port Gellhorn as Lucia\'s new surroundings and the pair\'s shared plan take shape.','story.ch3no':'CHAPTER 03 · 26 MISSIONS','story.ch3':'The Vice City scene expands, bringing connections to Boobie Ike, Dre\'Quan, Real Dimez and Raul.','story.ch4no':'CHAPTER 04 · 25 MISSIONS','story.ch4':'Business and criminal circles widen across the city as preparations for a larger operation take focus.','story.ch5no':'CHAPTER 05 · 7 MISSIONS','story.ch5':'The final chapter. We are deliberately not revealing the finale mission name or events here.','story.note':'Note: The 91-mission and chapter counts come from PC Gamer\'s November 18, 2026 mission guide, not an official Rockstar mission list. Some guides count optional jobs differently.',
  'cheats.howTitle':'HOW TO ENTER THE CODES','cheats.reported':'PUBLISHED BY THIRD-PARTY GUIDES','cheats.psSteps':'Open the phone with D-pad ↑ → hold L1 and press R1 → enter the directional sequence with the D-pad.','cheats.xboxSteps':'Open the phone with D-pad ↑ → hold LB and press RB → enter the directional sequence with the D-pad.','cheats.caution':'Important: Cheats become usable after the main story and each individual unlock requirement. Saving, trophies and achievements are disabled while cheats are active. Rockstar has not published an official cheat list; these are guide-reported entries.','links.kicker':'FILE 07 / RELATIONSHIP MAP','links.title':'WHO IS <span class="accent">CONNECTED?</span>','links.sub':'Relationships explicitly established in Rockstar character bios. Theories and inferences are not presented as facts.','links.source':'Rockstar character archive ↗','links.jasonluciaTitle':'The central pair','links.jasonlucia':'The two protagonists. A score gone wrong pulls them into a state-wide criminal conspiracy; their survival depends on relying on each other.','links.keysTitle':'The Keys circle','links.keys':'Cal is Jason\'s friend and an associate of Brian. Brian lets Jason stay rent-free at one of his properties in exchange for helping with local shakedowns.','links.musicTitle':'The Only Raw Records chain','links.music':'Boobie and Dre\'Quan are partners in the music business. Dre\'Quan signs Real Dimez, made up of Bae-Luxe and Roxy; the duo previously scored a hit with local rapper DWNPLY.','links.raulTitle':'A high-risk crew','links.raul':'Raul is a seasoned bank robber who looks for talented people willing to take big risks. Rockstar says his recklessness raises the stakes with every score.','links.loriTitle':'Brian\'s family','links.lori':'Lori is Brian\'s third wife. They continue smuggling through their boat yard in the Keys.','links.dwnplyTitle':'An earlier music connection','links.dwnply':'Bae-Luxe and Roxy have been friends since high school. An early hit with local rapper DWNPLY helped bring them a wider audience.','links.note':'This map summarizes relationships stated in Rockstar\'s official character introductions. It does not claim to cover every alliance, betrayal or finale outcome in the missions.',
  'opensource.kicker':'FILE 13 / COMMUNITY & CODE','opensource.title':'OPEN-SOURCE <span class="accent">LAB</span>','opensource.sub':'Community map data, interactive atlases and inspectable example repositories. These are not Rockstar game source code.','opensource.map':'A community map of landmarks identified so far in Leonida. The repository explicitly offers its landmark data and map tiles for reuse as Public Domain.','opensource.atlas':'A local-first community atlas with search and personal markers. Its code is AGPL-3.0-only; attribution for map data under CC BY 4.0 must be preserved separately.','opensource.sandbox':'An independent browser sandbox inspired by GTA VI, built with Three.js and Rapier. It is not Rockstar game code or an official mod.','opensource.rights':'Copyright note: Rockstar screenshots and promotional artwork are not open source. This archive hotlinks images from their source; their licences and ownership do not transfer to RynexDEV. Follow each repository licence and attribution rules before reusing open-source code or data.',
- 'footer.signature':'Design and development: RynexDEV','footer.disclaimer':'This independent fan project is not affiliated with Rockstar Games or Take-Two Interactive. GTA VI, images and related marks belong to their respective owners. Information checked November 20, 2026.',
+ 'footer.signature':'Design and development: RynexDEV','footer.disclaimer':'This independent fan project is not affiliated with Rockstar Games or Take-Two Interactive. GTA VI, images and related marks belong to their respective owners. Information and guide references rechecked November 28, 2026.',
  'tab.player':'Player','tab.combat':'Combat','tab.vehicle':'Vehicle','tab.environment':'Environment','tab.filter':'Screen filters','copy':'COPY','copied':'Code copied','notShared':'Button sequence not published yet','unlockUnknown':'Unlock condition not yet known','noResults':'No cheats match this search.','count':'entries',
  'confirmed':'OFFICIAL SOURCE','unknown':'NOT PUBLISHED YET','community':'COMMUNITY DATA','mapVisit':'View on map ↗'
 }
@@ -680,17 +792,140 @@ const MYSTERIES = [
  {status:'unknown',trTitle:'Tüm gizli mekânların listesi',enTitle:'A complete list of hidden places',tr:'Gizli mekânlar, rastgele olaylar ve keşif noktaları için tek bir resmî tam liste yayımlanmış değil. Güncel oyuncu keşiflerini topluluk haritasından takip et.',en:'There is no single complete official list of hidden places, random events and discoveries. Follow current player findings through the community map.',url:'https://www.gtabase.com/gta-6/map/'}
 ];
 
+
+const NEWS_ITEMS = [
+ {
+  date:'2026-11-23', category:'update', source:'Rockstar Support', image:IMG.vice,
+  titleTR:'İlk çıkış sonrası güncelleme yayımlandı',
+  textTR:'Rockstar Support’un 23 Kasım tarihli notları; çökme sorunları, takılı kalan hava durumu, otomatik kayıt, hikâye ve görev telefon aramaları, Wanted Level, spor salonundaki deadlift barı ve çitlere teslim edilen çantalarla ilgili yedi düzeltme listeliyor.',
+  titleEN:'First post-launch update released',
+  textEN:'Rockstar Support’s November 23 notes list seven fixes covering crashes, weather getting stuck, autosaving, story and mission phone calls, Wanted Level, the gym deadlift bar and partners handing bags to fences.',
+  url:'https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s',
+  tagTR:'RESMÎ YAMA',tagEN:'OFFICIAL PATCH'
+ },
+ {
+  date:'2026-11-23', category:'music', source:'Rockstar Newswire', image:IMG.cover,
+  titleTR:'GTA VI: The Album — Deluxe Edition çıktı',
+  textTR:'Deluxe Edition, ana albüme 23 yeni parça ekliyor. Duyuruda The Dare, Slayyyter, Denzel Curry, HEALTH, Power Trip ve Real Dimez x Sexyy Red gibi isimler öne çıkarılıyor.',
+  titleEN:'GTA VI: The Album — Deluxe Edition is out',
+  textEN:'The Deluxe Edition adds 23 new tracks to the original album, with contributions from The Dare, Slayyyter, Denzel Curry, HEALTH, Power Trip and Real Dimez x Sexyy Red, among others.',
+  url:'https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition',
+  tagTR:'MÜZİK',tagEN:'MUSIC'
+ },
+ {
+  date:'2026-11-23', category:'review', source:'Associated Press', image:IMG.rooftop,
+  titleTR:'İlk incelemeler Jason ve Lucia hikâyesini öne çıkarıyor',
+  textTR:'Associated Press’in incelemesi, Jason ve Lucia arasındaki ilişkiyi ve aksiyon yapısını değerlendiriyor; ayrıca oyunda 22 radyo istasyonu ve 700’den fazla lisanslı parça bulunduğunu bildiriyor. Bu sayılar bağımsız inceleme kaynağının aktarımıdır, Rockstar’ın resmî istasyon listesi değildir.',
+  titleEN:'Early reviews highlight Jason and Lucia’s story',
+  textEN:'The Associated Press review discusses Jason and Lucia’s relationship and the action, and reports 22 radio stations and more than 700 licensed tracks. Those totals are attributed to the independent review, not a Rockstar station list.',
+  url:'https://apnews.com/article/grand-theft-auto-vi-6-video-game-82404adf585e7242e61fb42e8aa05481',
+  tagTR:'BAĞIMSIZ İNCELEME',tagEN:'INDEPENDENT REVIEW'
+ },
+ {
+  date:'2026-11-23', category:'guide', source:'PC Gamer', image:IMG.cover,
+  titleTR:'Hile rehberi iki yeni ekran filtresi koduyla güncellendi',
+  textTR:'PC Gamer’ın 23 Kasım güncellemesi Videotape ve Dark Mirror dâhil yeni ekran filtresi kombinasyonlarını listeye ekledi. Bazı tuş dizileri başka rehberlerle uyuşmadığından arşivde uyarı etiketiyle gösteriliyor.',
+  titleEN:'Cheat guide adds two screen-filter inputs',
+  textEN:'PC Gamer’s November 23 update added screen-filter inputs including Videotape and Dark Mirror. Some sequences differ from other guides, so this archive flags them for caution.',
+  url:'https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/',
+  tagTR:'HİLE REHBERİ',tagEN:'CHEAT GUIDE'
+ },
+ {
+  date:'2026-11-20', category:'guide', source:'Monster Notebook', image:'https://blog.monsternotebook.com.tr/wp-content/uploads/GTA-6-Hileleri.webp',
+  titleTR:'Türkçe GTA VI hile rehberi yayımlandı',
+  textTR:'Monster Notebook’un 20 Kasım tarihli yazısı; hileleri açma yöntemi, PS5 ve Xbox tuş girişi, karakter/çatışma/araç ve görsel efekt kodlarından yayımlanan örnekleri Türkçe olarak derliyor. Kaynak bağımsız bir rehberdir; resmî Rockstar doğrulaması değildir.',
+  titleEN:'A Turkish-language GTA VI cheat guide is published',
+  textEN:'Monster Notebook’s November 20 article explains the cheat-entry method and lists reported character, combat, vehicle and visual-effect inputs. It is an independent guide, not official Rockstar confirmation.',
+  url:'https://blog.monsternotebook.com.tr/gta-6-hileleri/',
+  tagTR:'TÜRKÇE REHBER',tagEN:'TURKISH GUIDE'
+ },
+ {
+  date:'2026-10-29', category:'music', source:'Rockstar Newswire', image:IMG.cover,
+  titleTR:'Justice imzalı 30 parçalık özgün skor 11 Aralık’ta geliyor',
+  textTR:'Rockstar, Justice tarafından hazırlanan 30 parçalık GTA VI Original Score albümünü duyurdu. Yayın tarihi 11 Aralık 2026 olarak açıklandı; bu albüm ana soundtrack albümünden ayrı.',
+  titleEN:'Justice’s 30-track original score arrives December 11',
+  textEN:'Rockstar announced a 30-track GTA VI Original Score by Justice, scheduled for December 11, 2026. It is separate from the main soundtrack album.',
+  url:'https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice',
+  tagTR:'RESMÎ MÜZİK',tagEN:'OFFICIAL MUSIC'
+ },
+ {
+  date:'2026-10-08', category:'official', source:'Rockstar Newswire', image:IMG.rooftop,
+  titleTR:'Rockstar altı radyo istasyonunu ve podcastleri tanıttı',
+  textTR:'Resmî tanıtımda Cocoteo FM, Back Country Radio, AfroBank FM, The Chamber 106.6, Flash FM ve Dirty South Classics yer aldı. Rockstar ayrıca podcastleri ve yaya gezerken kulaklıkla dinlemeyi anlattı.',
+  titleEN:'Rockstar reveals six radio stations and podcasts',
+  textEN:'The official preview named Cocoteo FM, Back Country Radio, AfroBank FM, The Chamber 106.6, Flash FM and Dirty South Classics. Rockstar also discussed podcasts and listening on foot with headphones.',
+  url:'https://www.rockstargames.com/VI/music',
+  tagTR:'RESMÎ MÜZİK',tagEN:'OFFICIAL MUSIC'
+ },
+ {
+  date:'2026-11-20', category:'music', source:'Rockstar Newswire', image:IMG.rooftop,
+  titleTR:'34 parçalık resmî GTA VI albümü yayımlandı',
+  textTR:'Atlantic Records ortaklığıyla hazırlanan ana albüm, 34 özgün parçayla dijital müzik servislerinde ve seçili fiziksel formatlarda yayımlandı. Rockstar, Justice imzalı özgün oyun müziğinin 11 Aralık’ta geleceğini duyurdu.',
+  titleEN:'The official 34-track GTA VI album is available',
+  textEN:'The main album, created with Atlantic Records, arrived with 34 original songs on streaming services and selected physical formats. Rockstar announced that the original score by Justice is due December 11.',
+  url:'https://www.rockstargames.com/newswire/article/k4a8955a93o747/grand-theft-auto-vi-the-album-now-available',
+  tagTR:'MÜZİK',tagEN:'MUSIC'
+ },
+ {
+  date:'2026-11-19', category:'official', source:'Rockstar Newswire', image:IMG.hero,
+  titleTR:'Grand Theft Auto VI dünya çapında yayımlandı',
+  textTR:'Rockstar, GTA VI’ın 19 Kasım 2026’da PlayStation 5 ve Xbox Series X|S için dünya çapında erişime açıldığını duyurdu. Duyuru, Jason ve Lucia’nın Leonida’daki suç komplosuna sürüklenen hikâyesini de özetliyor.',
+  titleEN:'Grand Theft Auto VI launches worldwide',
+  textEN:'Rockstar announced that GTA VI became available worldwide on November 19, 2026 for PlayStation 5 and Xbox Series X|S. The announcement also outlines Jason and Lucia’s story amid a criminal conspiracy across Leonida.',
+  url:'https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available',
+  tagTR:'RESMÎ DUYURU',tagEN:'OFFICIAL'
+ },
+ {
+  date:'2026-11-05', category:'media', source:'Rockstar Games', image:IMG.map,
+  titleTR:'Resmî lansman galerisinde yeni Leonida kareleri',
+  textTR:'Rockstar, Vice City ve Leonida’dan yeni ekran görüntülerini lansman öncesi galeride yayımladı. Resmî medya arşivinde ekran görüntüleri, karakter görselleri, videolar ve Leonida harita posteri bulunuyor.',
+  titleEN:'New Leonida screenshots in the official launch gallery',
+  textEN:'Rockstar published new screenshots of Vice City and beyond in its pre-launch gallery. The official media archive now includes screenshots, character imagery, videos and the Leonida map poster.',
+  url:'https://www.rockstargames.com/VI/launch-gallery',
+  tagTR:'RESMÎ GÖRSEL',tagEN:'OFFICIAL MEDIA'
+ }
+];
+
+const NEWS_CATEGORY_LABELS = {
+ all:{tr:'Tümü',en:'All'},official:{tr:'Resmî',en:'Official'},update:{tr:'Yama',en:'Update'},
+ music:{tr:'Müzik',en:'Music'},review:{tr:'İnceleme',en:'Review'},media:{tr:'Görsel',en:'Media'},guide:{tr:'Rehber',en:'Guide'}
+};
+function escapeHTML(value){
+ return String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function formatNewsDate(iso){
+ const date=new Date(iso+'T12:00:00');
+ return new Intl.DateTimeFormat(currentLang==='tr'?'tr-TR':'en-US',{day:'numeric',month:'long',year:'numeric'}).format(date);
+}
+function renderNews(filter='all'){
+ const grid=$('#newsGrid');if(!grid)return;
+ const records=NEWS_ITEMS.filter(item=>filter==='all'||item.category===filter).sort((a,b)=>b.date.localeCompare(a.date));
+ if(!records.length){grid.innerHTML=`<div class="news-empty">${currentLang==='tr'?'Bu kategoride haber bulunamadı.':'No stories in this category.'}</div>`;return;}
+ grid.innerHTML=records.map(item=>{
+  const title=currentLang==='tr'?item.titleTR:item.titleEN;
+  const desc=currentLang==='tr'?item.textTR:item.textEN;
+  const tag=currentLang==='tr'?item.tagTR:item.tagEN;
+  const read=currentLang==='tr'?'Haberi kaynağında oku ↗':'Read at source ↗';
+  return `<article class="news-card">
+   <button class="news-image" type="button" data-news-image="${escapeHTML(item.image)}" data-news-alt="${escapeHTML(title)}" aria-label="${escapeHTML(title)}"><img src="${escapeHTML(item.image)}" alt="${escapeHTML(title)} — source image" loading="lazy"></button>
+   <div class="news-content"><div class="news-meta"><time datetime="${item.date}">${formatNewsDate(item.date)}</time><span class="news-tag">${escapeHTML(tag)}</span></div>
+   <h3>${escapeHTML(title)}</h3><p>${escapeHTML(desc)}</p>
+   <div class="news-footer"><span class="news-source">${escapeHTML(item.source)}</span><a class="news-read" href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer">${read}</a></div></div>
+  </article>`;
+ }).join('');
+ $$('.news-image').forEach(button=>button.addEventListener('click',()=>openLightbox(button.dataset.newsImage,button.dataset.newsAlt)));
+}
+
 const RADIO = [
- ['CR','Circoloco Records','Underground house & techno','Underground house ve techno'],
- ['CO','Cocoteo','Modern Latin','Modern Latin müzik'],
- ['BC','Back Country','Renegade country','Country / outlaw sound'],
- ['AB','Afro Bank FM','Amapiano, African classics, 3-step','Amapiano ve Afrika klasikleri'],
- ['CH','The Chamber','Metal','Metal'],
+ ['CO','Cocoteo FM','Modern Latin','Modern Latin'],
+ ['BC','Back Country Radio','Renegade country','Outlaw country'],
+ ['AB','AfroBank FM','Amapiano, African classics & 3-step','Amapiano, Afrika klasikleri ve 3-step'],
+ ['CH','The Chamber 106.6','Metal','Metal'],
  ['FM','Flash FM','Pop','Pop'],
  ['DS','Dirty South Classics','Southern rap & hip-hop classics','Southern rap ve hip-hop klasikleri']
 ];
 
-// Published cheat reference: PC Gamer guide updated Nov 19, 2026. Unknown sequences are intentionally blank.
+// Cross-checked cheat reference: GTA Addict (Nov 27), PC Gamer / GamesRadar (Nov 23), plus Monster Notebook (Nov 20). Blank inputs are intentionally not guessed.
 const CHEATS = {
  player:[
   ['250.000 $','$250,000','Açılma koşulu açıklanmadı','Unlock condition not stated','↑ → ↓ ← ↑ ← ↓ →'],
@@ -752,10 +987,10 @@ const CHEATS = {
   ['Neon orman','Neon Jungle','16 Girlypop aracının tümünü keşfet','Discover all 16 Girlypop vehicles',''],
   ['Geçmiş zaman','Yesteryear','Ridgway’i keşfet','Discover the Ridgway',''],
   ['Kataklizm','Cataclysm','Martha’s Vamos’u İlerleme menüsünde keşfet','Discover Martha’s Vamos in the Progress menu','↓↓↑→→↑←←→→'],
-  ['Video kaset','Videotape','Partnerinle 50 aktivite tamamla','Complete 50 activities with your partner',''],
-  ['Kara ayna','Dark Mirror','Araç satarak 500.000 $ kazan','Make $500,000 selling vehicles',''],
+  ['Video kaset','Videotape','Partnerinle 50 aktivite tamamla','Complete 50 activities with your partner','↓↓↑→→↑←←→↓'],
+  ['Kara ayna','Dark Mirror','Araç satarak 500.000 $ kazan','Make $500,000 selling vehicles','↓↓↑→→↑←←→←'],
   ['Migren','Migraine','6 yıldızlı aranma seviyesinde 6 dakika dayan','Survive 6 minutes with a 6-star wanted level',''],
-  ['Oyuncak ev','Dollhouse','Açılma koşulu açıklanmadı','Unlock condition not stated','↓↓↑→→↑←←↓→'],
+  ['Oyuncak ev','Dollhouse','Partnerinle toplam 8 saat geçir','Spend a total of 8 hours with your partner','↓↓↑→→↑←←↓→'],
   ['Balonlu sakız','Bubblegum','Vice City Flamingos için 24 koleksiyon kartını bul','Find all 24 collectible cards for the Vice City Flamingos',''],
   ['Hızlı ileri','Fast Forward','50 meditasyon tamamla','Complete 50 meditations',''],
   ['Balık gözü','Fisheye','100 balık yakala','Catch 100 fish',''],
@@ -763,6 +998,20 @@ const CHEATS = {
   ['Piksel sanatı','Pixel Art','Koleksiyon satarak 250.000 $ kazan','Make $250,000 selling collectibles',''],
   ['Cehennem manzarası','Hellscape','100 polis aracı çal','Steal 100 cop vehicles','']
  ]
+};
+
+
+const CHEAT_NOTES = {
+ 'Max Ammo': {tr:'Kaynak uyuşmazlığı: açılma koşulu 20 veya 25 bronz madalya olarak veriliyor.',en:'Source conflict: unlock is reported as 20 or 25 bronze medals.'},
+ 'Unlimited Focus': {tr:'Tuş dizisi kaynaklar arasında uyuşmuyor; denemeden önce rehberleri karşılaştır.',en:'The input sequence differs between guides; compare sources before trying.'},
+ 'Infinite Ammo': {tr:'Bazı listelerde son yön tuşu farklı aktarılıyor.',en:'Some lists report a different final direction.'},
+ 'No Reload': {tr:'Bazı listelerde son yön tuşu farklı aktarılıyor.',en:'Some lists report a different final direction.'},
+ 'Raise Wanted Level': {tr:'Açılma koşulu ve tuş dizisi için rehberler arasında farklılıklar var.',en:'Guides differ on the unlock requirement and input sequence.'},
+ 'MTL Pumper': {tr:'Araç hilesinin son yönleri bazı kaynaklarda farklı aktarılıyor.',en:'The final directions for this vehicle cheat differ in some sources.'},
+ 'HVY Bulldozer': {tr:'Araç hilesinin son yönleri bazı kaynaklarda farklı aktarılıyor.',en:'The final directions for this vehicle cheat differ in some sources.'},
+ 'Cycle Weather': {tr:'Tuş dizisi / açılma koşulu kaynaklarda aynı değil.',en:'The input sequence and unlock requirement are not consistent across guides.'},
+ 'Videotape': {tr:'Yeni yayımlanan kombinasyon; son yön tuşunda kaynak uyuşmazlığı bulunuyor.',en:'Newly published combination; sources disagree on the final direction.'},
+ 'Dark Mirror': {tr:'Sınırlı sayıda rehberde listeleniyor; bağımsız doğrulama bekleniyor.',en:'Listed by a limited number of guides; independent confirmation is pending.'}
 };
 
 const FAQ = {
@@ -773,6 +1022,7 @@ const FAQ = {
   ['Kaç ana bölge tanıtıldı?','Rockstar’ın resmî tanıtımlarında Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia ve Mount Kalaga olmak üzere altı bölge yer alıyor.'],
   ['Hileler nasıl giriliyor?','Ana hikâyeyi bitirip ilgili şartı tamamladıktan sonra telefon ekranını aç: PS5’te D-pad ↑, L1 + R1; Xbox’ta D-pad ↑, LB + RB; ardından yön kodunu gir. Hile kullanımı kayıt ve başarımları devre dışı bırakır.'],
   ['Hile açınca kayıt yapabilir miyim?','PC Gamer rehberi, hile etkinleştirildikten sonra oyun kaydının yapılamadığını belirtiyor. Hileleri ilerleme kaydetmek istediğin oturumda kullanma.'],
+  ['En son resmî güncelleme neyi düzeltti?','Rockstar Support’un 23 Kasım 2026 notları; çökmeler, hava durumunun takılması, otomatik kayıt, bazı telefon aramaları, Wanted Level, spor salonu ve çanta teslimi sorunları için düzeltmeler listeliyor.'],
   ['Kaç sürüm var?','Rockstar Support Standard Edition ve Ultimate Edition olmak üzere iki sürüm listeliyor. Standard sürüm sahipleri Ultimate yükseltmesini ayrıca satın alabiliyor.'],
   ['Fiziksel sürüm disk içeriyor mu?','Rockstar Support’a göre fiziksel kutu bir oyun diski değil, dijital indirme kodu içeriyor.']
  ],
@@ -783,6 +1033,7 @@ const FAQ = {
   ['How many main regions have been revealed?','Rockstar has featured six: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga.'],
   ['How do I enter cheats?','After finishing the main story and each unlock requirement, open the phone: D-pad ↑ then L1 + R1 on PS5, or D-pad ↑ then LB + RB on Xbox; enter the directional sequence. Cheats disable saving and achievements.'],
   ['Can I save after using a cheat?','PC Gamer’s guide says saving is disabled after a cheat is activated. Avoid cheats in a session where you need to save progress.'],
+  ['What did the latest official update fix?','Rockstar Support’s November 23, 2026 notes list fixes for crashes, stuck weather, autosaving, some phone calls, Wanted Level, a gym interaction and bag handoffs.'],
   ['How many editions are available?','Rockstar Support lists Standard Edition and Ultimate Edition. Standard owners can purchase the Ultimate upgrade separately.'],
   ['Does the physical edition contain a disc?','According to Rockstar Support, the physical box contains a digital download code rather than a game disc.']
  ]
@@ -790,6 +1041,7 @@ const FAQ = {
 
 let currentLang='tr';
 let currentCategory='player';
+window.currentNewsFilter='all';
 let savedLanguage=false;
 const $ = (s,root=document)=>root.querySelector(s);
 const $$ = (s,root=document)=>Array.from(root.querySelectorAll(s));
@@ -803,7 +1055,7 @@ function applyTranslations(lang){
  $$('[data-i18n-html]').forEach(el=>{const key=el.dataset.i18nHtml;if(I18N[currentLang][key]!==undefined)el.innerHTML=I18N[currentLang][key]});
  $$('[data-i18n-placeholder]').forEach(el=>{const key=el.dataset.i18nPlaceholder;if(I18N[currentLang][key]!==undefined)el.placeholder=I18N[currentLang][key]});
  $('#btnTr').classList.toggle('active',currentLang==='tr');$('#btnEn').classList.toggle('active',currentLang==='en');
- renderCheatTabs();renderCheats();renderRegions();renderCharacters();renderMysteries();renderRadio();renderFAQ();
+ renderCheatTabs();renderCheats();renderRegions();renderCharacters();renderMysteries();renderRadio();renderFAQ();renderNews(window.currentNewsFilter||'all');
 }
 function changeLang(lang){applyTranslations(lang);safeStorageSet('leonida-lang',lang)}
 function selectLang(lang){changeLang(lang);$('#langModal').classList.add('hidden')}
@@ -839,7 +1091,9 @@ function renderCheats(){
  if(!rows.length){$('#cheatList').innerHTML=`<div class="empty-state">${t('noResults')}</div>`;return}
  $('#cheatList').innerHTML=`<div class="cheat-head"><span>${currentLang==='tr'?'HİLE':'CHEAT'}</span><span>${currentLang==='tr'?'AÇILMA KOŞULU':'UNLOCK REQUIREMENT'}</span><span>${currentLang==='tr'?'TUŞ DİZİSİ':'SEQUENCE'}</span><span></span></div>`+rows.map(row=>{
   const code=row[4];const name=currentLang==='tr'?row[0]:row[1];const unlock=row[currentLang==='tr'?2:3];
-  return `<div class="cheat-row"><div class="cheat-name">${name}</div><div class="cheat-unlock">${unlock}</div><div class="cheat-code ${code?'':'cheat-unknown'}">${code||t('notShared')}</div><button class="copy-btn" type="button" ${code?'':'disabled'} data-copy="${code}">${code?t('copy'):'—'}</button></div>`;
+  const note=CHEAT_NOTES[row[1]];
+  const noteText=note?(currentLang==='tr'?note.tr:note.en):'';
+  return `<div class="cheat-row"><div class="cheat-name">${name}</div><div class="cheat-unlock">${unlock}</div><div class="cheat-code-wrap"><div class="cheat-code ${code?'':'cheat-unknown'}">${code||t('notShared')}</div>${noteText?`<small class="cheat-note">${noteText}</small>`:''}</div><button class="copy-btn" type="button" ${code?'':'disabled'} data-copy="${code}">${code?t('copy'):'—'}</button></div>`;
  }).join('');
  $$('.copy-btn:not(:disabled)').forEach(btn=>btn.addEventListener('click',()=>copyText(btn.dataset.copy)));
 }
@@ -851,13 +1105,21 @@ function openDetail(title,image,text,kicker){$('#detailTitle').textContent=title
 function closeModal(id){const m=document.getElementById(id);if(m)m.classList.remove('open');if(!$('.modal.open'))document.body.style.overflow=''}
 function openLightbox(src,alt){$('#lightboxImage').src=src;$('#lightboxImage').alt=alt||'GTA VI official artwork';$('#lightbox').classList.add('open');document.body.style.overflow='hidden'}
 $('#officialMap').addEventListener('click',()=>openLightbox(IMG.map,'Official Leonida map poster'));
+const COMMUNITY_MAPS={state:'https://map.stateofleonida.net/',ign:'https://www.ign.com/maps/gta-6/leonida'};
+$$('[data-map-src]').forEach(button=>button.addEventListener('click',()=>{
+ const key=button.dataset.mapSrc;
+ const frame=$('#communityMapFrame');
+ if(!frame||!COMMUNITY_MAPS[key])return;
+ frame.src=COMMUNITY_MAPS[key];
+ $$('[data-map-src]').forEach(item=>item.classList.toggle('active',item===button));
+}));
 
 const YOUTUBE_ARCHIVE = {
  videos: ['9dPRJVjtscQ','L_cnQJB5ZFU','HTmUBFGDJJA','1FFMPqTRetE'],
  shorts: ['a9Vh-29BKaE','gXrYOVwOma8','EOhjY7Nq8TU','RSePvUp97XI','vfif9VX6PnU','FPdr6L43uUs']
 };
 function youtubeCard(id,index,isShort){
- const label = `${isShort ? 'GTA VI Short' : 'GTA VI Hack Video'} ${String(index+1).padStart(2,'0')}`;
+ const label = `${isShort ? 'GTA VI Short' : 'GTA VI Video'} ${String(index+1).padStart(2,'0')}`;
  const thumb = `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
  const badge = isShort ? 'YOUTUBE SHORTS' : 'YOUTUBE VIDEO';
  const watchUrl = isShort ? `https://www.youtube.com/shorts/${id}` : `https://www.youtube.com/watch?v=${id}`;
@@ -916,8 +1178,17 @@ document.addEventListener('error',e=>{
   return;
  }
  // Keep the composition intact if Rockstar changes an asset URL.
- img.dataset.failed='1';img.style.opacity='.08';img.style.background='#191b29';
+ img.dataset.failed='1';img.style.opacity='.35';img.style.background='#191b29';img.alt=img.alt+' (görsel yüklenemedi; resmî medya bağlantısını aç)';
 },true);
+
+
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('[data-news-filter]');
+ if(!btn)return;
+ window.currentNewsFilter=btn.dataset.newsFilter||'all';
+ $$('.news-filter').forEach(x=>x.classList.toggle('active',x===btn));
+ renderNews(window.currentNewsFilter);
+});
 
 // Load an embedded YouTube player only after the visitor selects a thumbnail.
 document.addEventListener('click',e=>{
